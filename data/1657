@@ -547,7 +547,10 @@
     "name": "Aurora Core",
     "steam_appid": 4972450,
     "required_age": 0,
-    "is_free": false,
+    "is_free": true,
+    "dlc": [
+      5025880
+    ],
     "short_description": "1,000 sleepers, 100 waking hands and 1,500 light years of emptiness. As commander of the Aurora Core you assign your crew, ration oxygen and make decisions no one should survive. Will you bring your colony to Thalassa?",
     "supported_languages": "English, German",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972450/6acf7978b3788349c1aed33d7e0a3e41bc728661/header.jpg",
@@ -559,6 +562,12 @@
     ],
     "publishers": [
       "Xinokon Games"
+    ],
+    "demos": [
+      {
+        "appid": 5025880,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -578,12 +587,14 @@
       76,
       77,
       78,
-      79
+      79,
+      80
     ],
     "genres": [
       2,
       23,
-      28
+      28,
+      37
     ],
     "release_date": {
       "coming_soon": true,
@@ -3426,7 +3437,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "January 2027"
+      "date": "March 2027"
     },
     "support_info": {
       "url": "https://blackscalestudios.com/",
@@ -3832,7 +3843,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1725889
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Impersonal",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -3851,9 +3874,12 @@
       23,
       25
     ],
+    "achievements": {
+      "total": 34
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "30 Nov, 2026"
+      "coming_soon": false,
+      "date": "29 Nov, 2026"
     },
     "support_info": {
       "url": "",
@@ -3919,15 +3945,14 @@
     ],
     "genres": [
       3,
-      23,
-      70
+      23
     ],
     "achievements": {
       "total": 35
     },
     "release_date": {
       "coming_soon": false,
-      "date": "15 Oct, 2026"
+      "date": "29 Nov, 2026"
     },
     "support_info": {
       "url": "",
@@ -6896,7 +6921,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "December 2026"
+      "date": "Coming soon"
     },
     "support_info": {
       "url": "",

@@ -1657,8 +1657,7 @@
     "required_age": 0,
     "is_free": false,
     "dlc": [
-      5212350,
-      5240240
+      5212350
     ],
     "short_description": "The Sixth Dice is a dice-building roguelike with poker hands. Roll five dice, re-roll and modify them to form pairs, straights, or five-of-a-kind. Collect runes, skills, and relics to forge unique builds. Defeat the final boss to unlock the Sixth Dice\u2014showing any number you choose\u2014and endless mode.",
     "supported_languages": "Simplified Chinese<strong>*</strong>, English<strong>*</strong>, Spanish - Spain<strong>*</strong>, Russian<strong>*</strong>, German<strong>*</strong>, Portuguese - Brazil<strong>*</strong><br><strong>*</strong>languages with full audio support",
@@ -1672,13 +1671,19 @@
     "publishers": [
       "crouchingcatstudio"
     ],
-    "demos": [
+    "packages": [
+      1783300
+    ],
+    "package_groups": [
       {
-        "appid": 5240240,
-        "description": ""
+        "name": "default",
+        "title": "Buy The Sixth Die",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
       }
     ],
-    "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -1695,9 +1700,12 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 66
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "February 2027"
+      "coming_soon": false,
+      "date": "29 Nov, 2026"
     },
     "support_info": {
       "url": "",
@@ -4393,11 +4401,12 @@
     "package_groups": [],
     "platforms": {
       "windows": true,
-      "mac": false,
+      "mac": true,
       "linux": false
     },
     "categories": [
       2,
+      22,
       62,
       68,
       69,

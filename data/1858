@@ -1840,7 +1840,7 @@
     "platforms": {
       "windows": true,
       "mac": false,
-      "linux": true
+      "linux": false
     },
     "categories": [
       1,
@@ -2947,7 +2947,19 @@
     "publishers": [
       "Mazkof Games"
     ],
-    "package_groups": [],
+    "packages": [
+      1922473
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Oloid",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -2961,9 +2973,12 @@
       23,
       25
     ],
+    "achievements": {
+      "total": 21
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "30 Nov, 2026"
+      "coming_soon": false,
+      "date": "29 Nov, 2026"
     },
     "support_info": {
       "url": "https://oloid-game.ru",
@@ -3713,7 +3728,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Your heroes handle the fighting. Everything else is your problem. Recruit and level up adventurers, send them into auto-battles before quest timers run out, and grow your Guild Town in real time while Chaos creeps across the land.",
-    "supported_languages": "English, Polish, French, Italian, German, Spanish - Spain, Traditional Chinese, Simplified Chinese, Japanese, Portuguese - Portugal, Portuguese - Brazil, Russian, Ukrainian",
+    "supported_languages": "English, Polish, French, Italian, German, Spanish - Spain, Traditional Chinese, Simplified Chinese, Japanese, Portuguese - Portugal, Portuguese - Brazil, Russian, Ukrainian, Czech, Spanish - Latin America, Dutch, Indonesian, Korean, Turkish, Vietnamese, Hungarian, Thai",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575540/7120785a897a48c8197e4e38ff8819e34fa801fe/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575540/4f09e11017e802ecb3d7736ab91fdfddc58c49e8/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575540/4f09e11017e802ecb3d7736ab91fdfddc58c49e8/capsule_184x69.jpg",
@@ -4436,6 +4451,7 @@
     "categories": [
       1,
       2,
+      22,
       36,
       49,
       62
