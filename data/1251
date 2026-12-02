@@ -9011,21 +9011,15 @@
     "is_free": false,
     "short_description": "Mirkwood is a narrative-driven puzzle adventure set in a world fully aware of its digital existence. Use world-loading mechanics to solve puzzles and navigate the broken world.",
     "supported_languages": "English, Russian, French, German, Spanish - Spain",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/a94efb9b33d31c95cda125f1859c7bd8b44c0789/header.jpg?t=1749303388",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/7cfd7755457179ef3726170d9ef80baddbd00330/capsule_231x87.jpg?t=1749303388",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/7cfd7755457179ef3726170d9ef80baddbd00330/capsule_184x69.jpg?t=1749303388",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/a94efb9b33d31c95cda125f1859c7bd8b44c0789/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/7cfd7755457179ef3726170d9ef80baddbd00330/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/7cfd7755457179ef3726170d9ef80baddbd00330/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "Holographic Dreams"
     ],
     "publishers": [
       "Holographic Dreams"
-    ],
-    "demos": [
-      {
-        "appid": 3763600,
-        "description": ""
-      }
     ],
     "package_groups": [],
     "platforms": {
@@ -9051,29 +9045,11 @@
       "url": "",
       "email": "holographicdreamsinc@gmail.com"
     },
-    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3754760?t=1749303388",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/5737f69cfca0ab828b897f48f87f301a5e2156ce/page_bg_raw.jpg?t=1749303388",
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3754760",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754760/5737f69cfca0ab828b897f48f87f301a5e2156ce/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
-    },
-    "ratings": {
-      "dejus": {
-        "rating_generated": "1",
-        "rating": "l",
-        "required_age": "0",
-        "banned": "0",
-        "use_age_gate": "0",
-        "descriptors": ""
-      },
-      "steam_germany": {
-        "rating_generated": "1",
-        "rating": "0",
-        "required_age": "0",
-        "banned": "0",
-        "use_age_gate": "0",
-        "descriptors": ""
-      }
     }
   },
   "3755890": {
@@ -12389,7 +12365,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Q4 2026"
+      "date": "Q1 2027"
     },
     "support_info": {
       "url": "",
@@ -12641,11 +12617,14 @@
     "steam_appid": 3755200,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5591290
+    ],
     "short_description": "Build your city block by block and defeat waves of mechs in this tower defense roguelike! Combine powerful cannons with unique effects to survive the unforgiving wasteland and explore the underground to gather resources and find powerful relics.",
     "supported_languages": "English<strong>*</strong>, French<strong>*</strong>, German<strong>*</strong>, Simplified Chinese<strong>*</strong>, Spanish - Latin America<strong>*</strong>, Traditional Chinese<strong>*</strong>, Japanese<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Russian<strong>*</strong><br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/230709c53949a74d16a8e77f42dabe3bf54deef8/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/5528e0cdb9af3f891c1f9cbd5037bb22ab631fba/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/5528e0cdb9af3f891c1f9cbd5037bb22ab631fba/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/347d55efdc3c110a13db113edcf51c2d6825349b/header_alt_assets_0.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/abbeccb92cf2f40e2c19bac78116b32c4e5375d8/capsule_231x87_alt_assets_0.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3755200/abbeccb92cf2f40e2c19bac78116b32c4e5375d8/capsule_184x69_alt_assets_0.jpg",
     "website": "https://brainflick.ch/",
     "developers": [
       "Brainflick"
@@ -12653,7 +12632,19 @@
     "publishers": [
       "Brainflick"
     ],
-    "package_groups": [],
+    "packages": [
+      1321508
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Cannon Keep",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -12678,8 +12669,11 @@
       28,
       70
     ],
+    "achievements": {
+      "total": 52
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "2 Dec, 2026"
     },
     "support_info": {
@@ -14295,7 +14289,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Q1 2027"
+      "date": "2027"
     },
     "support_info": {
       "url": "",

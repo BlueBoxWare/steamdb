@@ -411,7 +411,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Coy's Escape is a 2D turn-based roguelike deckbuilder. Choose one of three heroes, build your deck from over 200 cards, and fight your way through a ruined world. Uncover clues and piece together what brought the world to an end.",
-    "supported_languages": "Simplified Chinese, Traditional Chinese",
+    "supported_languages": "Simplified Chinese, Traditional Chinese, English, French, Spanish - Spain, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378740/640d58947922dc127a6ca9b27a3c397a7e9f0894/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378740/3a7333f653aaa2132d6d18a8ffc1345ddbdbaba1/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378740/3a7333f653aaa2132d6d18a8ffc1345ddbdbaba1/capsule_184x69.jpg",
@@ -868,7 +868,7 @@
       5388120
     ],
     "short_description": "A minimalist chess roguelite played on 4\u00d74 boards, with the classic pieces and all the beauty of chess. Build your board and fight for checkmate.",
-    "supported_languages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Korean, Spanish - Latin America, Japanese, Polish, Portuguese - Brazil, Russian",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Korean, Japanese, Polish, Portuguese - Brazil, Russian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378250/80ee76c147a4e39da223e6c01fce37fa6a0b9e62/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378250/d2c2c065d135848f0e92b3a2eb7aaf4468a72900/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378250/d2c2c065d135848f0e92b3a2eb7aaf4468a72900/capsule_184x69.jpg",
@@ -2753,17 +2753,23 @@
     "steam_appid": 5377230,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A blizzard buries your mountain cabin, and a werewolf pack finds you. Break up furniture to feed the fire or board up the windows. Stay warm, drive the pack back with your axe, and survive three nights, each harder than the last.",
+    "short_description": "A blizzard has buried your mountain cabin, and a werewolf pack has found you. Every board you break off the furniture either feeds the fire or covers a window, never both. Survive three nights, each harder than the last.",
     "supported_languages": "English",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377230/199d76d2516683930fb57ddb10557a5223fd7961/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377230/d632e371003e2625c36cd24e3a3bceed4dcae106/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377230/d632e371003e2625c36cd24e3a3bceed4dcae106/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377230/4ca984bb2da92f5b522b6509018774b0bca9c1d8/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377230/286161a93adeb8321300936856c9717527a2089a/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377230/286161a93adeb8321300936856c9717527a2089a/capsule_184x69.jpg",
     "website": "https://moonbloodmountain.com",
     "developers": [
       "KonfliKtion Studios"
     ],
     "publishers": [
       "KonfliKtion Creative"
+    ],
+    "demos": [
+      {
+        "appid": 5444210,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -2778,8 +2784,7 @@
       67,
       68,
       69,
-      74,
-      78
+      74
     ],
     "genres": [
       1,
@@ -4576,7 +4581,19 @@
     "publishers": [
       "ShatteredBitsStudio"
     ],
-    "package_groups": [],
+    "packages": [
+      1857543
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Do A Kickflip",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4586,6 +4603,7 @@
       2,
       15,
       22,
+      23,
       25,
       28,
       55,
@@ -4608,9 +4626,12 @@
       18,
       23
     ],
+    "achievements": {
+      "total": 10
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Q4 2026"
+      "coming_soon": false,
+      "date": "30 Nov, 2026"
     },
     "support_info": {
       "url": "",
@@ -5610,7 +5631,19 @@
     "publishers": [
       "Main Tank Software"
     ],
-    "package_groups": [],
+    "packages": [
+      1857479
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy ShootyCraft - Cosmetic Supporter Pack",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -5627,15 +5660,16 @@
       56,
       57,
       58,
-      59
+      59,
+      62
     ],
     "genres": [
       1,
       23
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "1 Dec, 2026"
     },
     "support_info": {
       "url": "",

@@ -1117,8 +1117,8 @@
     "is_free": false,
     "controller_support": "full",
     "dlc": [
-      5183340,
-      5187630
+      5187630,
+      5183340
     ],
     "short_description": "A cozy first-person sorting game set in a cluttered 1980s basement. Find thousands of scattered dice, identify their sets and return each one to the correct display. Play solo or in co-op, choose a fantasy class and unlock magical powers that make sorting easier.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Portuguese - Portugal, Simplified Chinese, Russian, Korean, Polish",
@@ -1140,7 +1140,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1754351
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Roll for Order: Sort Every Set!",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -1170,8 +1182,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 22
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "1 Dec, 2026"
     },
     "support_info": {
@@ -1818,7 +1833,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Coming soon"
+      "date": "15 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -3122,12 +3137,6 @@
     ],
     "publishers": [
       "fairx"
-    ],
-    "demos": [
-      {
-        "appid": 5411300,
-        "description": ""
-      }
     ],
     "package_groups": [],
     "platforms": {
@@ -5396,7 +5405,7 @@
     "package_groups": [],
     "platforms": {
       "windows": true,
-      "mac": false,
+      "mac": true,
       "linux": true
     },
     "categories": [

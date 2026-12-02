@@ -4597,7 +4597,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Co-op horror mystery for 2-4 players with no combat, only clues. Search a tainted forest by day, hold the cabin through paranormal nights, and solve co-op puzzles to uncover the ritual that changes every run.",
-    "supported_languages": "English<strong>*</strong>, Spanish - Spain<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3836350/82e61a180b4edf145cda49e3ccb83c358fe89dde/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3836350/11b72b721eca8c96398602210e3b6aadfdad423c/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3836350/11b72b721eca8c96398602210e3b6aadfdad423c/capsule_184x69.jpg",
@@ -12321,7 +12321,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1349232
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Realm Nine",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -12344,8 +12356,11 @@
       23,
       25
     ],
+    "achievements": {
+      "total": 24
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "30 Nov, 2026"
     },
     "support_info": {

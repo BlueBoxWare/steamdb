@@ -737,7 +737,8 @@
     "steam_appid": 5005920,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A football manager where your decisions count, not luck: tactics with test runs, transfers, stadium, fans, Merch Lab. Every matchday plays out as a 3D broadcast. Six game worlds, up to 3,054 clubs, 29 languages, native on Windows and Linux.",
+    "controller_support": "full",
+    "short_description": "A football (soccer) club manager where your decisions count, not luck: tactics with test runs, transfers, stadium, fans, Merch Lab. Every matchday plays out as a 3D broadcast. Six game worlds, up to 3,054 clubs, 29 languages, native on Windows and Linux.",
     "supported_languages": "English<strong>*</strong>, French<strong>*</strong>, Italian<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Bulgarian<strong>*</strong>, Traditional Chinese<strong>*</strong>, Simplified Chinese<strong>*</strong>, Danish<strong>*</strong>, Finnish<strong>*</strong>, Greek<strong>*</strong>, Indonesian<strong>*</strong>, Japanese<strong>*</strong>, Korean<strong>*</strong>, Malay<strong>*</strong>, Dutch<strong>*</strong>, Norwegian<strong>*</strong>, Polish<strong>*</strong>, Portuguese - Portugal<strong>*</strong>, Romanian<strong>*</strong>, Swedish<strong>*</strong>, Spanish - Latin America<strong>*</strong>, Thai<strong>*</strong>, Czech<strong>*</strong>, Turkish<strong>*</strong>, Ukrainian<strong>*</strong>, Hungarian<strong>*</strong>, Vietnamese<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005920/66903c363de4eb7ff5edad919e75fae4a94da65e/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005920/dea3a0b4f659676b9ec782c39d57bd84d9913c52/capsule_231x87.jpg",
@@ -778,7 +779,12 @@
       17,
       22,
       23,
+      28,
       30,
+      55,
+      56,
+      57,
+      58,
       62,
       64,
       67,
@@ -790,6 +796,7 @@
       80
     ],
     "genres": [
+      2,
       18,
       23,
       28
@@ -2578,7 +2585,7 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Runtime Terror is a bullet heaven roguelite where you play the malware. Auto-fire through hordes of antivirus, draft upgrades into builds that break the system, and trigger the Kill Switch when it closes in. How far can you get before you're deleted?",
+    "short_description": "Runtime Terror is a bullet heaven roguelite where you play the malware. Auto-fire through hordes of antivirus, evolve weapons when YOU choose, then freeze the fight with Kill Switch, rewind your death with System Restore, or turn the swarm on itself with Root Access.",
     "supported_languages": "English, French, German, Japanese, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004990/71ef0ad88aaba5b0159cfd41d2f2e11e18344f96/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004990/3feef9df6371f2fcbd4621d017127965fbb0dfb9/capsule_231x87.jpg",
@@ -2608,18 +2615,18 @@
       23,
       25,
       28,
+      43,
       55,
       56,
       57,
       58,
       62,
-      66,
       67,
       68,
-      69,
       74,
       75,
-      78
+      78,
+      82
     ],
     "genres": [
       1,
@@ -2705,9 +2712,6 @@
     "steam_appid": 5004450,
     "required_age": 0,
     "is_free": false,
-    "dlc": [
-      5290920
-    ],
     "short_description": "TimeslotTV is personal media software that organizes your video, audio, and image files into a simulated live television experience. Create a lineup, get comfortable and channel surf to a simpler time.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004450/7c6129ea885fb7583e9192a68363729f0fd04b70/header.jpg",
@@ -2886,7 +2890,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1736251
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy The Attic: A Mystery Puzzle Game",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -2915,8 +2931,11 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 20
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "2 Dec, 2026"
     },
     "support_info": {
@@ -5047,6 +5066,8 @@
     },
     "categories": [
       2,
+      22,
+      23,
       62
     ],
     "genres": [
@@ -6514,7 +6535,7 @@
     "dlc": [
       5293900
     ],
-    "short_description": "Aim for 100 million fish! Catch fish, earn money, and unlock skills as your hauls grow and your fishing speeds up. Recruit divers, drones, and UFOs in this short pixel-art incremental fishing game, and reel in the very last fish in 4\u20135 hours.",
+    "short_description": "Aim for 100 million fish! Catch fish, earn money, and unlock skills as your hauls grow and your fishing speeds up. Recruit divers, drones, and UFOs in this short pixel-art incremental fishing game, and reel in the very last fish in 5\u20136 hours.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Indonesian, Thai, Turkish, Vietnamese, Portuguese - Brazil, Traditional Chinese, Japanese, Korean, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/ac916d88d80a9a49eff36c864f12b03d8af24a4b/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004930/89bebac5cc768283233639aa796449a737f0e46d/capsule_231x87.jpg",
@@ -7099,7 +7120,7 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006550/7437a6a8b821be123aaa03d0f8e3c594fedb9bb1/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006550/09293e64602a4123383edb3d1d65556595774c2a/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006550/09293e64602a4123383edb3d1d65556595774c2a/capsule_184x69.jpg",
-    "website": "https://skyranis.skycers.com/",
+    "website": "https://skyranis.com/",
     "developers": [
       "Skyranis Studios"
     ],
@@ -7236,7 +7257,7 @@
       5358270
     ],
     "short_description": "Starcore is a free-to-play voxel fortress-defense roguelite. Build, mine, research, and fight escalating swarms solo or in four-player co-op. Wage team battles in Corenet, or create and share custom scenarios through Steam Workshop.",
-    "supported_languages": "English<strong>*</strong>, Spanish - Latin America<strong>*</strong>, Japanese, German, Portuguese - Brazil, Russian, Simplified Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "supported_languages": "English<strong>*</strong>, Spanish - Latin America<strong>*</strong>, Japanese, German, Portuguese - Brazil, Russian, Simplified Chinese<strong>*</strong>, French<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/609a030f46b38d1ecd120e3bc355429f5b84c70f/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/224ead8d1496ec7f6da0cacf9d98942ef2080062/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006630/224ead8d1496ec7f6da0cacf9d98942ef2080062/capsule_184x69.jpg",
