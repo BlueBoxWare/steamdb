@@ -14196,6 +14196,9 @@
     "steam_appid": 3668730,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5218620
+    ],
     "short_description": "Join the San Bernardino neighborhood watch as you try to save your overpriced house from zombies and dinosaurs.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3668730/39fb7042c00af5c2e799f6b5919935a44f0a2980/header.jpg",
@@ -14208,7 +14211,25 @@
     "publishers": [
       "Missing Frame Entertainment"
     ],
-    "package_groups": [],
+    "demos": [
+      {
+        "appid": 5218620,
+        "description": ""
+      }
+    ],
+    "packages": [
+      1292408
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy San Bernardino",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -14227,8 +14248,8 @@
       70
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "3 Dec, 2026"
+      "coming_soon": false,
+      "date": "2 Dec, 2026"
     },
     "support_info": {
       "url": "https://www.missingframeentertainment.com/",
@@ -14237,7 +14258,10 @@
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3668730",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3668730",
     "content_descriptors": {
-      "ids": [],
+      "ids": [
+        2,
+        5
+      ],
       "notes": "The game features fast-paced, first-person shooter violence where players use an assortment of firearms to defend against hordes of zombies and dinosaurs. However, the game contains absolutely no references to, or depictions of, sexual content, alcohol, drugs, or illegal substances."
     }
   },

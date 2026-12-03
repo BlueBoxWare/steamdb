@@ -2198,7 +2198,7 @@
     "name": "Ammerow: Lands Beyond",
     "steam_appid": 5247100,
     "required_age": 0,
-    "is_free": true,
+    "is_free": false,
     "dlc": [
       5290510,
       5299290
@@ -2215,7 +2215,19 @@
     "publishers": [
       "John Horton"
     ],
-    "package_groups": [],
+    "packages": [
+      1943098
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Ammerow: Lands Beyond",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -2229,7 +2241,6 @@
       3,
       23,
       25,
-      37,
       70
     ],
     "release_date": {
