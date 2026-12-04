@@ -743,7 +743,7 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Two children journey through worlds shaped by emotions to save their parents. Work together, solve puzzles, face strange creatures, and reverse gravity to transform the rules, gameplay, and music, either solo or in local co-op.",
+    "short_description": "Play solo or in co-op as a brother and sister on a quest to save their parents. Explore worlds shaped by emotions and work together to solve puzzles, battle strange creatures, and reverse gravity to transform the rules, gameplay, and music.",
     "supported_languages": "English, French<strong>*</strong>, Spanish - Spain, Simplified Chinese<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5019740/682bfbdd0bdc1fb6c36ef4b8a3c04d1fea7bea4e/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5019740/4c1c7b7ec5ce4a30d4a0c0329cedcb4700644239/capsule_231x87.jpg",
@@ -2585,9 +2585,6 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "dlc": [
-      5336840
-    ],
     "short_description": "You're a debt collector tasked with tracking down everyone who owes a debt in the afterlife. Journey through grim lands full of dangerous creatures and old debts long overdue. Hunt. Kill. Negotiate. Not even death can save you from your debts.",
     "supported_languages": "English, French, German, Polish, Portuguese - Portugal, Russian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020460/3aced5d143c3a7849997fe58906b81265bbaecc4/header.jpg",
@@ -2600,13 +2597,19 @@
     "publishers": [
       "Brookside Studio "
     ],
-    "demos": [
+    "packages": [
+      1741049
+    ],
+    "package_groups": [
       {
-        "appid": 5336840,
-        "description": ""
+        "name": "default",
+        "title": "Buy Debtrize",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
       }
     ],
-    "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -2628,8 +2631,11 @@
       23,
       25
     ],
+    "achievements": {
+      "total": 14
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "3 Dec, 2026"
     },
     "support_info": {
@@ -4625,7 +4631,7 @@
     "name": "Joker Master",
     "steam_appid": 5020530,
     "required_age": 0,
-    "is_free": true,
+    "is_free": false,
     "short_description": "A roguelike deckbuilder where poker hands set the score and Jokers break the math. Draft and augment your build wave by wave, then take it into ranked PvP where both sides play by the same rules. Same hand, different Joker, different outcome.",
     "supported_languages": "English, Japanese<strong>*</strong>, Korean<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020530/32feaf1ae032dbe8b985b0aed1147bd5653bec68/header.jpg",
@@ -4653,8 +4659,7 @@
       77
     ],
     "genres": [
-      2,
-      37
+      2
     ],
     "release_date": {
       "coming_soon": false,
