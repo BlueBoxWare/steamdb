@@ -1304,9 +1304,6 @@
     "steam_appid": 5045910,
     "required_age": 0,
     "is_free": false,
-    "dlc": [
-      5216490
-    ],
     "short_description": "Explore a messy gallery filled with shattered sculptures inspired by real works from Ancient Greece, Rome, Egypt, and other cultures throughout history. Find where each piece belongs, restore the statues, improve your abilities, and put the gallery back together\u2014one piece at a time.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Portuguese - Portugal, Russian, Simplified Chinese, Turkish, Korean",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045910/196626f5e7e2e0b7ae22a48d736fd8f5e5a8aad1/header.jpg",
@@ -1319,13 +1316,19 @@
     "publishers": [
       "civciv"
     ],
-    "demos": [
+    "packages": [
+      1749435
+    ],
+    "package_groups": [
       {
-        "appid": 5216490,
-        "description": ""
+        "name": "default",
+        "title": "Buy Statue Gallery: Back in One Piece",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
       }
     ],
-    "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -1345,8 +1348,11 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 6
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "4 Dec, 2026"
     },
     "support_info": {
@@ -4053,7 +4059,7 @@
       5262680
     ],
     "short_description": "A relaxing idle city-builder where a single hut grows into a sprawl of millions. Build production chains, let your civilisation expand while you're away, and Ascend to push the whole world up an order of magnitude.",
-    "supported_languages": "English<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Czech<strong>*</strong>, Polish<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "supported_languages": "English, German, Spanish - Spain, Czech, Polish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045220/b854301e775a3e7155d117b88785838d430d2200/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045220/2f5dbb5be638325a2f307fb21fd283790518ff10/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5045220/2f5dbb5be638325a2f307fb21fd283790518ff10/capsule_184x69.jpg",
@@ -4074,7 +4080,7 @@
     "platforms": {
       "windows": true,
       "mac": false,
-      "linux": true
+      "linux": false
     },
     "categories": [
       2,
@@ -4082,6 +4088,7 @@
       22,
       23,
       25,
+      30,
       62,
       64,
       66,
