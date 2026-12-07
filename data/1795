@@ -3897,7 +3897,7 @@
     "steam_appid": 5386970,
     "required_age": 0,
     "is_free": false,
-    "short_description": "The all-in-one streaming software for solo VTubers. Connect your model, go live from Live Station, run donation alerts and reactions, play with chat on your stage and wrap up after the stream, all in one Windows app.",
+    "short_description": "Windows streaming software that puts everything a VTuber stream needs in one app: your model, stage, donation effects, streaming and recording. Go live on CHZZK, YouTube, Twitch and SOOP with no other broadcasting software needed.",
     "supported_languages": "English, Japanese, Korean, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386970/228ddda4fd0230e0a26bf9c3c353f53447f32586/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386970/b6208a0be4f4e795271a2fbc4f6fce008baa7d93/capsule_231x87.jpg",
@@ -6738,7 +6738,7 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Raise chickens, rabbits, pigs, and cows on the most chaotic ranch you\u2019ve ever seen. Expand your operation solo or bring a friend in this challenging FPS farming simulator.",
+    "short_description": "A 1-3 player physics based farming simulator. Raise chickens, cows, pigs, sheep and rabbits, sell them to the dealer and beat the bosses to grow your ranch. A bonus mode &quot;Boss Rush&quot; for up to 4 players, with endless rounds of enemies and insane upgrades.",
     "supported_languages": "English<strong>*</strong>, Russian<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387980/6e2319e6fcc511ec56b3e4a46f765d6f1b14d2e3/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387980/5dc9810d6bd0f56f94527db68bc4f4f21b102f8e/capsule_231x87.jpg",
@@ -6756,7 +6756,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1860590
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Ragdoll Ranch",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -6787,8 +6799,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 52
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "7 Dec, 2026"
     },
     "support_info": {
