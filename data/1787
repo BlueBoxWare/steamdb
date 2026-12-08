@@ -332,6 +332,7 @@
     "steam_appid": 5362020,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "One drives blind. One reads a tablet that will not stay in their hands. Mud on the glass, a door that flies open, eurobeat on the dash, and a tree with your name on it. Scream the turns. Pray they hear LEFT!",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362020/fdafac6a97129e0bc04895c981b135022f167f90/header.jpg",
@@ -353,7 +354,12 @@
     "categories": [
       1,
       9,
+      28,
       38,
+      55,
+      56,
+      57,
+      58,
       62
     ],
     "genres": [
@@ -5387,7 +5393,19 @@
     "publishers": [
       "Freaxer Games"
     ],
-    "package_groups": [],
+    "packages": [
+      1852448
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Sinalau Bakas",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -5410,8 +5428,11 @@
       25,
       28
     ],
+    "achievements": {
+      "total": 5
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "7 Dec, 2026"
     },
     "support_info": {
@@ -6248,7 +6269,7 @@
       28
     ],
     "achievements": {
-      "total": 34
+      "total": 35
     },
     "release_date": {
       "coming_soon": false,

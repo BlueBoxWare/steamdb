@@ -6741,7 +6741,7 @@
     "name": "\u7b49\u4e00\u4e2a\u86cb / Waiting for an Egg",
     "steam_appid": 4145110,
     "required_age": 0,
-    "is_free": true,
+    "is_free": false,
     "short_description": "A cozy pixel pasture &amp; typing deskpet along your screen edge! Chicks sync with real keystrokes &amp; mouse, ignite combo sparks, act out shift-handover skits, bonk a wooden fish, collect 40 relics &amp; hatch 40 eggs\u2014100% local privacy, Steam-free autostart. One-time purchase, zero MTX.",
     "supported_languages": "Simplified Chinese, English, Japanese, Korean, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145110/27bff2905b31fb1ba65c51eb969e98a1c4949035/header.jpg",
@@ -6754,7 +6754,19 @@
     "publishers": [
       "Charmpoint"
     ],
-    "package_groups": [],
+    "packages": [
+      1990155
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy \u7b49\u4e00\u4e2a\u86cb / Waiting for an Egg",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -9603,7 +9615,8 @@
     ],
     "genres": [
       2,
-      4
+      4,
+      23
     ],
     "achievements": {
       "total": 13

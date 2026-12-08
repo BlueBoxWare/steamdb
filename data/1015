@@ -4827,7 +4827,8 @@
     "steam_appid": 3047000,
     "required_age": 0,
     "is_free": false,
-    "short_description": "This is a free-kick football game in which you choose how to beat the wall and the goalkeeper: curl it, hit a knuckleball, or shoot low when the wall jumps. You can also cross to your teammates or play set pieces with them.",
+    "controller_support": "full",
+    "short_description": "A free-kick football game. Pick a technique and shoot to score past the defensive wall and the goalkeeper, who often tries to predict where you shoot. Curl the ball around the wall, dip it over or hit a knuckleball. You can also whip in a cross for your teammates or run set-piece routines with them.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Russian, Simplified Chinese, Danish, Dutch, Ukrainian, Portuguese - Brazil, Bulgarian, Hungarian, Romanian, Swedish, Thai, Turkish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047000/03530261449632da42bfb1a4582323b80ed7f433/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3047000/e9a6af3a07abbf58c1c2acb2b81b45a3b86c4605/capsule_231x87.jpg",
@@ -4839,7 +4840,19 @@
     "publishers": [
       "TDSoftwareZ"
     ],
-    "package_groups": [],
+    "packages": [
+      1083047
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy FFS: Football Freekick Simulator",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4852,13 +4865,14 @@
       23,
       24,
       25,
+      28,
       37,
       44,
       49,
+      57,
       62,
       67,
       68,
-      74,
       78
     ],
     "genres": [
@@ -4866,8 +4880,11 @@
       18,
       23
     ],
+    "achievements": {
+      "total": 38
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "7 Dec, 2026"
     },
     "support_info": {

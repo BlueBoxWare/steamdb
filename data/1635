@@ -2987,6 +2987,9 @@
     "steam_appid": 4905620,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5352560
+    ],
     "short_description": "Daisy Trains is a vibrant, 3D train puzzle game where you will build railways and manage trains to deliver colored cargo containers to their destinations. Daisy chain your routes together to connect every puzzle in the world to answer the ultimate question - where are all these containers going!?",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905620/479f16a1010fbbe5bda5de46867247ff976d1925/header.jpg",
@@ -7395,9 +7398,6 @@
     "steam_appid": 4905060,
     "required_age": 0,
     "is_free": false,
-    "dlc": [
-      5292130
-    ],
     "short_description": "You are a sheep equipped with a pogo stick, and you want to reach the Moon! Collect coins, upgrade your abilities, and master various platforms as you climb from your home all the way to the Moon.",
     "supported_languages": "English, French, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905060/c773f49674707b4a00567949c19fb157664a020e/header.jpg",
@@ -7410,13 +7410,19 @@
     "publishers": [
       "Aqua Bird"
     ],
-    "demos": [
+    "packages": [
+      1703056
+    ],
+    "package_groups": [
       {
-        "appid": 5292130,
-        "description": ""
+        "name": "default",
+        "title": "Buy Pogo to the Moon",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
       }
     ],
-    "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -7436,8 +7442,11 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 10
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "7 Dec, 2026"
     },
     "support_info": {
@@ -8045,7 +8054,7 @@
   },
   "4907780": {
     "type": "game",
-    "name": "Luck in the Dark",
+    "name": "Slot Tactics",
     "steam_appid": 4907780,
     "required_age": 0,
     "is_free": false,
@@ -8687,7 +8696,7 @@
     "steam_appid": 4907680,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A tactical football card battler where every move counts. Build your squad, predict your opponent and battle for control of three pitch zones in fast-paced PvP matches built around simultaneous hidden moves. Discover hidden talents, manage your players and climb seven competitive leagues.",
+    "short_description": "A tactical card battler set in the world of football management, where every move counts. Build your squad, read your opponent and fight for three zones of the pitch in fast PvP matches with simultaneous moves. Raise your Collection Level, unlock new footballers and climb seven leagues to the title.",
     "supported_languages": "English, Russian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907680/4a9102562e059a7cb0d27c08ffb69a2578ed032d/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907680/145cdb07b51540562ad61a3011c706e9efbdf1f6/capsule_231x87.jpg",
@@ -8702,7 +8711,7 @@
     "package_groups": [],
     "platforms": {
       "windows": true,
-      "mac": false,
+      "mac": true,
       "linux": false
     },
     "categories": [
@@ -8712,7 +8721,10 @@
       35,
       36,
       49,
-      62
+      62,
+      68,
+      74,
+      76
     ],
     "genres": [
       2,

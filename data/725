@@ -14042,7 +14042,7 @@
     "name": "Blobek",
     "steam_appid": 2176670,
     "required_age": 0,
-    "is_free": true,
+    "is_free": false,
     "short_description": "Speed ACTION! Excellent soundtrack! Fast JUMP! Disaster! RAMPAGE! ENERGY!",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2176670/header.jpg",
@@ -14055,7 +14055,19 @@
     "publishers": [
       "Raw Formula"
     ],
-    "package_groups": [],
+    "packages": [
+      1987982
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Blobek",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,

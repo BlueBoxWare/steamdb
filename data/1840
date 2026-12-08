@@ -553,7 +553,7 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Run a cozy wizard's gem shop in a world of stained glass! Steer seed crystals across a magical lattice to grow flawless gems, cut them, and sell them to picky customers. Grow stones in your cellar, read tomorrow's omen in the stars, and restore an ancient faceting machine!",
+    "short_description": "Run a cozy wizard's gem shop in a world of stained glass! Buy minerals at the morning market, open your doors, and sell gems you grow and cut yourself. Stock your velvet tray, get to know your regulars, then close up and count the takings.",
     "supported_languages": "English<strong>*</strong>, French<strong>*</strong>, Italian<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Japanese<strong>*</strong>, Korean<strong>*</strong>, Russian<strong>*</strong>, Simplified Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520710/d47ea1b748feb4eb7148a940e38c758696d2fcbe/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520710/7cc05a882a795f840bc6878a6e2df6da504d6f58/capsule_231x87.jpg",
@@ -2083,7 +2083,15 @@
     },
     "categories": [
       2,
-      62
+      13,
+      22,
+      23,
+      62,
+      65,
+      68,
+      69,
+      74,
+      78
     ],
     "genres": [
       1,
@@ -2482,7 +2490,7 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521650/11f554778be0a4df0d343ba2bc871ba7e5e4618f/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521650/c503c4c999f1a1b8aa93db457cd27eb8ea13fa0b/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521650/c503c4c999f1a1b8aa93db457cd27eb8ea13fa0b/capsule_184x69.jpg",
-    "website": null,
+    "website": "https://paezyi.dev/",
     "developers": [
       "Paezyi Interactive"
     ],
@@ -4212,7 +4220,7 @@
     "controller_support": "full",
     "short_description": "Start by digging and selling sand, then build an automated factory and army of machines. Process every grain for higher value, reinvest in better industry, and grow your machines to speed up the factory. Dig deep into the pit to uncover the mystery of the sand falling from the sky.",
     "supported_languages": "English, Simplified Chinese",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520760/e01151e097679fb1499a3de2f799e00e9c9f3a72/header.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520760/a84add3347c4ab74120830ecba2fea1ead407485/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520760/e728e229c3435d9f4c1290f8dec7d7c2d9dd8c29/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520760/e728e229c3435d9f4c1290f8dec7d7c2d9dd8c29/capsule_184x69.jpg",
     "website": null,
@@ -5330,7 +5338,7 @@
     "is_free": false,
     "controller_support": "full",
     "short_description": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
-    "supported_languages": "English, French, Italian, German, Spanish - Spain, Danish, Japanese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish, Finnish, Norwegian, Swedish",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Danish, Japanese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish, Finnish, Norwegian, Swedish, Arabic, Ukrainian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3b5c575382a75864278235c8ab20ff4bcf9419c7/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/b7162bebe2e59cce6a3671651a18c4525e094bbe/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/b7162bebe2e59cce6a3671651a18c4525e094bbe/capsule_184x69.jpg",
@@ -5340,6 +5348,12 @@
     ],
     "publishers": [
       "Carrot Cult"
+    ],
+    "demos": [
+      {
+        "appid": 5533940,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -6573,12 +6587,17 @@
       "linux": true
     },
     "categories": [
+      1,
       2,
+      9,
       15,
       18,
       22,
       23,
       25,
+      27,
+      38,
+      48,
       62,
       67,
       68,
@@ -6959,7 +6978,19 @@
     "publishers": [
       "Fleshforge Studio"
     ],
-    "package_groups": [],
+    "packages": [
+      1904565
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Deck'em Down - Fenris the Moonhowl",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
