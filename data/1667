@@ -2103,7 +2103,7 @@
     "steam_appid": 5002240,
     "required_age": 0,
     "is_free": false,
-    "short_description": "The companion app for every game you play. Build each game its own workspace from 24 drag-and-drop modules: checklists, maps, trackers, timers, notes and more. Pin it as an overlay, share setups on the Steam Workshop, and keep it all on your PC. No accounts. No subscription.",
+    "short_description": "The companion app for every game you play, video or tabletop. Build each game its own workspace from 28 modules, or import one from a PDF like a character sheet or rulebook. Search it all, drop live dice and links into your notes, pin it as an overlay. No accounts. No subscription.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002240/5f0237781099c6eb0e05133ea5c45a666b0716c0/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002240/a99d6e690dfbc6c8f0f08ed173033eba0905a243/capsule_231x87.jpg",
@@ -2843,7 +2843,7 @@
     "is_free": false,
     "controller_support": "full",
     "short_description": "Chaos Protocol is a horror Co-op TPS. Players must destroy enemies and corrupted Cores to cleanse the area.",
-    "supported_languages": "English, Japanese<strong>*</strong>, Korean, Simplified Chinese, Traditional Chinese<br><strong>*</strong>languages with full audio support",
+    "supported_languages": "English, Japanese<strong>*</strong>, Korean<strong>*</strong>, Simplified Chinese<strong>*</strong>, Traditional Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001150/3607708a7e8114a70d3ea141f3a5781097184861/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001150/c2d7aad3bdd21f1c79c12590bb4d5c5b6f6ddc39/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001150/c2d7aad3bdd21f1c79c12590bb4d5c5b6f6ddc39/capsule_184x69.jpg",
@@ -7788,7 +7788,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1735627
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Five Nines - Datacenter Simulator",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -7808,8 +7820,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 29
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "8 Dec, 2026"
     },
     "support_info": {

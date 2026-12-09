@@ -3030,6 +3030,9 @@
     "steam_appid": 5219280,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5397530
+    ],
     "short_description": "Lead Liu Bei, Cao Cao, or Sun Quan through a single-player campaign built around Sichuan Blood Battle Mahjong. Recruit renowned officers, form a three-hero squad, combine unique skills with Peng, Kong, and winning hands, and conquer 42 battles across three alternate-history routes.",
     "supported_languages": "English<strong>*</strong>, Simplified Chinese<strong>*</strong>, Traditional Chinese<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219280/24c83ff488d3849ca5cb4e0d37c0b6fbeef671c2/header.jpg",
@@ -4581,6 +4584,12 @@
     ],
     "publishers": [
       "Ikemoto Systems"
+    ],
+    "demos": [
+      {
+        "appid": 5715970,
+        "description": ""
+      }
     ],
     "packages": [
       1805493
@@ -7107,8 +7116,8 @@
     "short_description": "A stylish roguelike deckbuilder where two heroes fight as one. Weave cross-combos, parry to hold the line, and unleash Unison finishers as you sail a collapsing multiverse \u2014 retreading a fixed fate, again and again, to gather the Echoes of a lost truth.",
     "supported_languages": "English, Japanese, Korean, Simplified Chinese, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/251d49906160b5edaf90137fadf90a26a8663950/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/d63baf6e7d9a25bc0676d62ea17cabd1373ae339/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/d63baf6e7d9a25bc0676d62ea17cabd1373ae339/capsule_184x69.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/fc657401a54e53b8a4da13afc2072f89831cfe88/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/fc657401a54e53b8a4da13afc2072f89831cfe88/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "Tinogames Inc."
@@ -7245,7 +7254,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1805774
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy To\u00f1ita",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -7253,6 +7274,7 @@
     },
     "categories": [
       2,
+      22,
       28,
       62,
       67,
@@ -7265,9 +7287,12 @@
       9,
       23
     ],
+    "achievements": {
+      "total": 18
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "December 2026"
+      "coming_soon": false,
+      "date": "8 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -7308,7 +7333,9 @@
     "categories": [
       2,
       28,
-      62
+      62,
+      69,
+      74
     ],
     "genres": [
       23,
@@ -7801,6 +7828,128 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5218340",
     "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218340/a5502bb84bd2d54ae83351fbfbc42c9007ca48fa/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5217190": {
+    "type": "dlc",
+    "name": "Nova Drift - Weapon Mutations",
+    "steam_appid": 5217190,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "The Nova Drift: Weapon Mutations DLC allows you to mutate the game's arsenal into drastically different forms, effectively doubling the weapon count! Build how you want to play with an even greater variety of tools.",
+    "fullgame": {
+      "appid": "858210",
+      "name": "Nova Drift"
+    },
+    "supported_languages": "English, French, Russian, Simplified Chinese, Traditional Chinese, Japanese, Polish, Portuguese - Brazil, Korean, Spanish - Spain, German",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217190/c6e5c8f6105dc8135766a08d3b9e6936a7c2d6b2/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217190/a3b38e5329768b829021b6c29f8ecdab3463c01f/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217190/a3b38e5329768b829021b6c29f8ecdab3463c01f/capsule_184x69.jpg",
+    "website": "http://www.novadrift.io",
+    "developers": [
+      "Chimeric"
+    ],
+    "publishers": [
+      "Pixeljam"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    },
+    "categories": [
+      2,
+      21,
+      22,
+      23,
+      25,
+      28,
+      62,
+      64,
+      66,
+      68,
+      69,
+      74,
+      75,
+      76,
+      78,
+      79
+    ],
+    "genres": [
+      1,
+      23
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Q1 2027"
+    },
+    "support_info": {
+      "url": "http://www.pixeljam.com",
+      "email": "miles@pixeljam.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5217190",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217190/2922b00cf5ca2bbb4040d28fe70da89fc3fd4a7c/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5218010": {
+    "type": "game",
+    "name": "Eternal Heart \u4e09\u5091\u7de8",
+    "steam_appid": 5218010,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "A tactical RPG of fate and bonds. The choices of a single knight will reshape a continent teeming with intrigue. Does glory or ruin await him...?\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000",
+    "supported_languages": "Japanese, English, Simplified Chinese",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218010/77c709779f52038037445b9677f37e621a46afcd/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218010/03149b33fd213e94955cd4194c1268167fa04d58/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218010/03149b33fd213e94955cd4194c1268167fa04d58/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "\u30b2\u30f3\u30b2\u30f3\uff06\u30e8\u30c3\u30b7\u30fc"
+    ],
+    "publishers": [
+      "\u30b2\u30f3\u30b2\u30f3\uff06\u30e8\u30c3\u30b7\u30fc"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      22,
+      23,
+      28,
+      62,
+      74,
+      75,
+      76,
+      80
+    ],
+    "genres": [
+      3,
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Q1 2027"
+    },
+    "support_info": {
+      "url": "https://ci-en.net/creator/12636",
+      "email": ""
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5218010",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5218010",
     "content_descriptors": {
       "ids": [],
       "notes": null
