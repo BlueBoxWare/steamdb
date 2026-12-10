@@ -1242,8 +1242,7 @@
       62
     ],
     "genres": [
-      2,
-      3,
+      1,
       23,
       25
     ],
@@ -1604,6 +1603,7 @@
     "steam_appid": 4264440,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "Raise and evolve your own dragons in this roguelike action RPG. Build a deck of rare power cards, defeat epic bosses across dangerous lands and protect your village from the Dark Lord. Every run makes your dragon stronger.",
     "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Turkish<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264440/ed077c8b722881fd02487b59b84f8475664a573a/header.jpg",
@@ -1616,7 +1616,19 @@
     "publishers": [
       "Queen"
     ],
-    "package_groups": [],
+    "packages": [
+      1492309
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Dragon Guardians",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -1627,6 +1639,7 @@
       22,
       23,
       25,
+      28,
       62
     ],
     "genres": [
@@ -1635,9 +1648,12 @@
       4,
       70
     ],
+    "achievements": {
+      "total": 22
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "9 Dec, 2026"
     },
     "support_info": {
       "url": "https://queendeveloper.net",

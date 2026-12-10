@@ -272,6 +272,8 @@
     ],
     "genres": [
       23,
+      25,
+      28,
       37
     ],
     "achievements": {
@@ -681,7 +683,8 @@
       62
     ],
     "genres": [
-      9
+      9,
+      23
     ],
     "release_date": {
       "coming_soon": true,
@@ -2506,7 +2509,7 @@
     "steam_appid": 5303380,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Turn your desktop into a cozy crayon fish farm! Keep typing and clicking while you work\u2014fish eat, grow, and earn gold in this idle collector. Hatch surprise eggs for 29 species (even CatFih and Dih) and paint your own fish. It counts your total keys and clicks, never which ones.",
+    "short_description": "An idle collecting game where crayon-drawn fish swim right across your desktop. Every keystroke drops a little food, every egg is a surprise, and your fish keep growing while you work.",
     "supported_languages": "English, Korean, French, German, Spanish - Spain, Russian, Spanish - Latin America, Portuguese - Brazil, Polish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303380/0777b074d44e7bcac0ef595724cea9ae49fc8099/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303380/5ba8773e708f339659890ff033a63a7f8720beea/capsule_231x87.jpg",
@@ -5635,6 +5638,12 @@
     "publishers": [
       "Orange Studio"
     ],
+    "demos": [
+      {
+        "appid": 5572920,
+        "description": ""
+      }
+    ],
     "package_groups": [],
     "platforms": {
       "windows": true,
@@ -5652,12 +5661,11 @@
     ],
     "genres": [
       4,
-      23,
-      28
+      23
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "December 2026"
+      "date": "Coming soon"
     },
     "support_info": {
       "url": "",
@@ -6156,7 +6164,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Welcome aboard the world's cheapest airline! Team up with 1\u20134 friends as the crew of a plane that's falling apart mid-flight. Patch engines, put out fires, calm panicking passengers, and somehow land in one piece.",
-    "supported_languages": "English",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Danish, Ukrainian, Russian, Bulgarian, Hungarian, Indonesian, Turkish, Greek, Norwegian, Czech, Japanese, Polish, Thai, Swedish, Simplified Chinese, Traditional Chinese, Finnish, Dutch, Portuguese - Brazil, Portuguese - Portugal, Vietnamese, Arabic, Korean, Malay",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303060/927784f97571d98570077cadc4d6a66b9f75d217/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303060/23960e614137164451b8185553f7969d6ba66b99/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303060/23960e614137164451b8185553f7969d6ba66b99/capsule_184x69.jpg",
@@ -6167,7 +6175,19 @@
     "publishers": [
       "FLYFISH"
     ],
-    "package_groups": [],
+    "packages": [
+      1833049
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Dear Passengers: Airline Chaos",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -6184,9 +6204,12 @@
       4,
       28
     ],
+    "achievements": {
+      "total": 20
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Q4 2026"
+      "coming_soon": false,
+      "date": "10 Dec, 2026"
     },
     "support_info": {
       "url": "",

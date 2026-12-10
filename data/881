@@ -7637,9 +7637,9 @@
     "is_free": false,
     "short_description": "&quot;Hello, This Is Bear&quot; is a game where you control a little bear to solve sokoban style puzzles. Bear may be small, but is more than strong enough to push around a variety of heavy looking puzzle mechanics.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/header.jpg?t=1729539672",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/capsule_231x87.jpg?t=1729539672",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/capsule_184x69.jpg?t=1729539672",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "earend"
@@ -7654,7 +7654,8 @@
       "linux": false
     },
     "categories": [
-      2
+      2,
+      62
     ],
     "genres": [
       23
@@ -7667,29 +7668,11 @@
       "url": "",
       "email": "support@earend.net"
     },
-    "background": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/page_bg_generated_v6b.jpg?t=1729539672",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/page.bg.jpg?t=1729539672",
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2645770",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2645770/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
-    },
-    "ratings": {
-      "dejus": {
-        "rating_generated": "1",
-        "rating": "10",
-        "required_age": "10",
-        "banned": "0",
-        "use_age_gate": "0",
-        "descriptors": "Medo"
-      },
-      "steam_germany": {
-        "rating_generated": "1",
-        "rating": "12",
-        "required_age": "12",
-        "banned": "0",
-        "use_age_gate": "0",
-        "descriptors": "Gewalt"
-      }
     }
   },
   "2645190": {
@@ -14613,18 +14596,18 @@
     "is_free": false,
     "controller_support": "full",
     "dlc": [
+      4861590,
       4873370,
       4063520,
-      4861590,
       4861560,
       4861570,
       4861580
     ],
     "short_description": "Star Trek: Voyager - Across the Unknown is a story-driven survival strategy game in which the fate of the iconic starship is in your hands. Take the helm, manage the ship and resources, and make difficult decisions. Will you be able to bring home the ship and its crew?",
     "supported_languages": "English<strong>*</strong>, French, German<strong>*</strong>, Spanish - Spain, Polish, Russian, Simplified Chinese, Japanese<br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/966ab60972481545b3556e2b71dbe99307ba7ef7/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/be41ff71b3f3d73566a3aec812615e4760c7111e/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/be41ff71b3f3d73566a3aec812615e4760c7111e/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/63543fe69614564854ce601828805250c1778030/header_alt_assets_6.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/b7ef2f88f477e959dfea8adc8138073320c30250/capsule_231x87_alt_assets_6.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643390/b7ef2f88f477e959dfea8adc8138073320c30250/capsule_184x69_alt_assets_6.jpg",
     "website": "https://www.stvatu.com/",
     "developers": [
       "Gamexcite"
@@ -14910,13 +14893,19 @@
     "publishers": [
       "Halo Games"
     ],
-    "demos": [
+    "packages": [
+      948552
+    ],
+    "package_groups": [
       {
-        "appid": 4373050,
-        "description": ""
+        "name": "default",
+        "title": "Buy 999 Seconds! Survivors",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
       }
     ],
-    "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -14924,6 +14913,7 @@
     },
     "categories": [
       2,
+      22,
       23,
       28,
       62,
@@ -14937,8 +14927,11 @@
       1,
       70
     ],
+    "achievements": {
+      "total": 51
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "10 Dec, 2026"
     },
     "support_info": {

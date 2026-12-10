@@ -2492,7 +2492,7 @@
     "steam_appid": 3806530,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Can you tell which definitions are fake and which aren't? OneMore combines traditional word-building games with rounds where you try to pick the one true definition out of four - three of them built by an AI.",
+    "short_description": "Build five words from a handful of letters (plus one wildcard letter you can reuse as much as you want) - then face an AI liar or judge. Spot the real definition out of four, or write your own to be graded live. Every letter was hand-cast in real plaster and 3D-scanned.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3806530/778340f9ad5c4fe00e32cfb0c16f06a030ddcc11/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3806530/38961b8c4e32b0e47eb6726159364b4b938ef080/capsule_231x87.jpg",
@@ -2510,7 +2510,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1338874
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy OneMore",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -2528,8 +2540,11 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 44
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "9 Dec, 2026"
     },
     "support_info": {
