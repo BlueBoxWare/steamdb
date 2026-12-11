@@ -5035,9 +5035,9 @@
     "is_free": false,
     "short_description": "Fifty rare clover specimens are hidden in a meadow of up to five million plants, with nothing to mark them. Harvest it in first person, by hand and then by blade, pour the crop into the buyer yourself, and build a collection that makes the work lighter.",
     "supported_languages": "Polish, English, French, Italian, German, Spanish - Spain, Simplified Chinese, Czech, Japanese, Korean, Portuguese - Portugal, Russian, Turkish, Hungarian, Slovak",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373980/37a96b3e5ef52e540d69568c568e9cf74364a6eb/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373980/12c747fc23429282aea2c4c6149ba960b6d5b9be/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373980/12c747fc23429282aea2c4c6149ba960b6d5b9be/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373980/b029de3c7dbe33dd8ed2260e93725cabc9e5b352/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373980/9315897ccdfa175ce17603e9621338d9090f602b/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373980/9315897ccdfa175ce17603e9621338d9090f602b/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "MGDB Studio"
@@ -5045,7 +5045,19 @@
     "publishers": [
       "MGDB Studio"
     ],
-    "package_groups": [],
+    "packages": [
+      1856100
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Find The Clover",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -5053,6 +5065,7 @@
     },
     "categories": [
       2,
+      22,
       62
     ],
     "genres": [
@@ -5060,9 +5073,12 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 21
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "11 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -6365,7 +6381,7 @@
       5380320
     ],
     "short_description": "A cozy pop-up storybook village builder. Lay paper tiles that pop up off the page, welcome villagers home and make their wishes come true. Read your village's story in its own storybook, then build freely in creative mode, or without end on a map that keeps unfolding.",
-    "supported_languages": "English, French, German, Spanish - Spain, Japanese, Simplified Chinese, Korean",
+    "supported_languages": "English, French, German, Spanish - Spain, Japanese, Simplified Chinese, Korean, Italian, Polish, Portuguese - Brazil, Russian, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374020/0d4b7e87913bb91ccd06fb324e8c8cdbf6240c3d/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374020/94fb928797dd0611da863f2b991dc4b3d4d677b4/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374020/94fb928797dd0611da863f2b991dc4b3d4d677b4/capsule_184x69.jpg",
@@ -7253,11 +7269,17 @@
     "publishers": [
       "Sharkbowl Games"
     ],
+    "demos": [
+      {
+        "appid": 5669270,
+        "description": ""
+      }
+    ],
     "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
-      "linux": false
+      "linux": true
     },
     "categories": [
       2,

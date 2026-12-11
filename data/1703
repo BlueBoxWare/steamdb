@@ -428,8 +428,8 @@
     ],
     "platforms": {
       "windows": true,
-      "mac": false,
-      "linux": false
+      "mac": true,
+      "linux": true
     },
     "categories": [
       2,
@@ -474,7 +474,7 @@
     "dlc": [
       5161160
     ],
-    "short_description": "A real electronics simulator: build robots, a 1970s pinball table and a 1980s dart machine from real parts (solenoids, gears, connecting rods, relays, transistors). Wire the circuit, switch on, find out why it won't run: every current is computed, every fault has a cause.",
+    "short_description": "A real electronics simulator: build a robot, a pinball table, a dart machine and the telephones of 1876 to 1900 with real parts (solenoids, relays, transistors, chips). Wire it, switch it on, find what's wrong: every current is calculated.",
     "supported_languages": "English, French, German, Spanish - Spain, Japanese, Portuguese - Brazil, Russian, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/cb8efb85ca831607eeef9c51057eb9cf4cd94732/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110200/1b68ea89ed4e5e083ca3aa012b08da21ec0b709c/capsule_231x87.jpg",
@@ -500,6 +500,7 @@
     },
     "categories": [
       2,
+      22,
       62,
       68,
       79
@@ -1952,15 +1953,14 @@
     ],
     "genres": [
       23,
-      28,
-      70
+      28
     ],
     "achievements": {
       "total": 19
     },
     "release_date": {
       "coming_soon": false,
-      "date": "9 Nov, 2026"
+      "date": "10 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -3548,7 +3548,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1770276
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Royal Bomb Squad POP!",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -3583,8 +3595,11 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 17
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "10 Dec, 2026"
     },
     "support_info": {
@@ -3698,7 +3713,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Coming soon"
+      "date": "June 2027"
     },
     "support_info": {
       "url": "https://pearlverie.com/",
@@ -3899,6 +3914,9 @@
     "steam_appid": 5111590,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5324280
+    ],
     "short_description": "Hammer your swords, take on increasingly risky upgrades, and sell your successful creations for profit in this casual swordsmithing game. Failed upgrades shatter your sword, but even the broken scraps can be recycled to improve your forge.",
     "supported_languages": "English, Japanese, Korean, Simplified Chinese, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111590/d26eca41faec3bbc515ae9cb072e49a9a5113782/header.jpg",
@@ -3910,6 +3928,12 @@
     ],
     "publishers": [
       "wasabiman"
+    ],
+    "demos": [
+      {
+        "appid": 5324280,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -4449,7 +4473,7 @@
     "name": "Balloon Bus",
     "steam_appid": 5111440,
     "required_age": 0,
-    "is_free": false,
+    "is_free": true,
     "controller_support": "full",
     "short_description": "Freeze a color. Catch the bus. A puzzle game about herding kids. Korean localization improved.",
     "supported_languages": "English, Korean",
@@ -4463,19 +4487,7 @@
     "publishers": [
       "Studio Sieun"
     ],
-    "packages": [
-      1770528
-    ],
-    "package_groups": [
-      {
-        "name": "default",
-        "title": "Buy Balloon Bus",
-        "description": "",
-        "save_text": "",
-        "display_type": 0,
-        "is_recurring_subscription": "false"
-      }
-    ],
+    "package_groups": [],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4491,7 +4503,8 @@
     ],
     "genres": [
       4,
-      23
+      23,
+      37
     ],
     "achievements": {
       "total": 10
@@ -6131,9 +6144,9 @@
     "is_free": false,
     "short_description": "Build your streaming career from a cramped basement to the top of the charts. Play games, entertain your chat, grow your audience, earn money, upgrade your setup, and compete against rival creators on your journey to becoming the #1 streamer.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/84ad2ef98a3ae9d20f19a38e4a93a26ff7925168/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/a724e3b89abee859325846136d87b8fe8b66b5aa/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/a724e3b89abee859325846136d87b8fe8b66b5aa/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/2b7c46252abf1d614b24fbb62bb9dc9c731468fb/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/c2856281c55d80cf8de76fc2e5124fe99a0760df/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/c2856281c55d80cf8de76fc2e5124fe99a0760df/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "ShIRLey",
@@ -7696,6 +7709,72 @@
         5
       ],
       "notes": "This game contains mature sexual content, nudity, and graphic violence. Sexual content includes sexual situations and explicit depictions of sexual activity and nudity between adult characters. The game also contains scenes of murder, death, blood, injuries, and gore.\r\n\r\nSome scenes may depict characters being threatened, attacked, injured, or killed. Violence and sexual content are presented as part of the game's interactive cinematic story and may vary depending on the player's choices.\r\n\r\nThe game does not contain sexual violence or non-consensual sexual activity."
+    }
+  },
+  "5109950": {
+    "type": "game",
+    "name": "Vampi Flasher",
+    "steam_appid": 5109950,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "Play as Vampi, a vampire queen stranded in the modern human world, in this 3D stealth exhibitionism sandbox. Slip through a town full of townsfolk and police, flash and pose for the thrill of being seen, and try not to get caught.",
+    "supported_languages": "English, Japanese, Korean, Simplified Chinese, Thai, Polish, Portuguese - Brazil, Ukrainian, Vietnamese",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109950/7d31db576debf5c6ddcfe737430690f33b5d3daf/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109950/5266655a007e78485bb16aa09e9c83724a887469/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109950/5266655a007e78485bb16aa09e9c83724a887469/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "Tamto666"
+    ],
+    "publishers": [
+      "Tamto666"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      28,
+      55,
+      56,
+      57,
+      58,
+      62,
+      67,
+      68,
+      69,
+      75,
+      76,
+      78,
+      79
+    ],
+    "genres": [
+      1,
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "To be announced"
+    },
+    "support_info": {
+      "url": "https://discord.gg/qZayVz7fuZ",
+      "email": ""
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5109950",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109950/7996ac1f300eb0b3c90158eb983cf7e131a3ec40/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "notes": "Vampi Flasher is an adults-only game. All characters are adults (18+).\n\n- Frequent full nudity of the playable character (anime-style 3D).\n- Public exhibitionism: flashing, posing and taking selfies in a town and a supermarket full of NPCs. NPCs may stare, film her with their phones or call the police.\n- Masturbation and climax animations, including in public places.\n- A wearable vibrating egg (sex toy) with adjustable intensity.\n- Public urination.\n- Fetish outfits, including a collar-and-tail \"maso dog\" outfit with pet-play crawling.\n- Sexual touching with NPC partners: men fondle her breasts and genitals until she climaxes. After being caught this only happens if she chooses to give in, and the player can break free at any time.\n- Humiliation themes."
     }
   }
 }

@@ -2322,10 +2322,10 @@
     "required_age": 0,
     "is_free": true,
     "dlc": [
+      5662880,
       5584190,
       5584350,
-      5584470,
-      5662880
+      5584470
     ],
     "short_description": "A tiny zombie survival game that lives on your Windows taskbar. Your pixel survivor fights the undead, gathers loot and grows stronger while you work. Forge better gear, build your skills and take on giant bosses.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Simplified Chinese, Portuguese - Brazil, Bulgarian, Danish, Indonesian, Dutch, Finnish, Traditional Chinese, Japanese, Korean, Spanish - Latin America, Polish, Hungarian, Malay, Norwegian, Portuguese - Portugal, Romanian, Russian, Thai, Turkish, Ukrainian, Vietnamese, Greek, Czech, Swedish",
@@ -2334,10 +2334,10 @@
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524760/3aa36aafae998bd0fde1834ca830eb44d04379ff/capsule_184x69.jpg",
     "website": "https://royuegames.com/",
     "developers": [
-      "Royue Games"
+      "RG"
     ],
     "publishers": [
-      "Royue Games"
+      "RG"
     ],
     "package_groups": [],
     "platforms": {
@@ -2360,8 +2360,11 @@
       37,
       70
     ],
+    "achievements": {
+      "total": 25
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "11 Dec, 2026"
     },
     "support_info": {
@@ -3664,7 +3667,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "3 Mar, 2027"
+      "date": "11 Jan, 2027"
     },
     "support_info": {
       "url": "",
@@ -4846,7 +4849,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1904887
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy One More Chest!",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4880,8 +4895,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 15
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "10 Dec, 2026"
     },
     "support_info": {
@@ -5764,7 +5782,7 @@
     "steam_appid": 5524690,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Tunes Together is a chill desktop music box you play with friends. Up to eight of you make relaxing tunes together from your own desks, with notes tuned to sound good side by side. Keep your band playing while you work or study, dress them up, and share your tunes.",
+    "short_description": "Tunes Together is a musical desktop companion game you play with friends. Up to eight of you jam from your own desks and make relaxing tunes together, with every note hand-tuned to fit. Keep your adorable band playing while you work or study, dress them up, and share your tunes.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524690/8af588e447eeafb50a92f844ff14b471c92b081e/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524690/e73d4decefd08375f5723b60c9218e377908dd01/capsule_231x87.jpg",
@@ -5795,7 +5813,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "8 Mar, 2027"
+      "date": "Coming soon"
     },
     "support_info": {
       "url": "",
@@ -5814,8 +5832,8 @@
     "steam_appid": 5523070,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Build a war train and blast through endless goblin hordes. Buy, arrange, upgrade and fuse your cars, then watch one pulse of energy charge through the whole train. A roguelite auto-battler across 12 worlds and 12 colossal bosses.",
-    "supported_languages": "English, Portuguese - Brazil",
+    "short_description": "Build a war train out of cars and locomotives, then watch it carve its own way through monster hordes across the wasteland. A roguelite auto-battler where the order of your cars decides how a pulse of energy flows through the whole train.",
+    "supported_languages": "English, Portuguese - Brazil, French, Italian, German, Simplified Chinese, Traditional Chinese, Korean, Spanish - Latin America, Japanese, Polish, Russian, Thai, Turkish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523070/7a05e264af372926e923204825959059a9537f9b/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523070/76ef1f76c8db6dbe1652284be73393e9af92be3a/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523070/76ef1f76c8db6dbe1652284be73393e9af92be3a/capsule_184x69.jpg",
@@ -5825,6 +5843,12 @@
     ],
     "publishers": [
       "ACS Games"
+    ],
+    "demos": [
+      {
+        "appid": 5733860,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -5866,6 +5890,198 @@
         5
       ],
       "notes": "Wreckrail Express has frequent fantasy violence: a war train shoots, blows up and runs over hordes of goblins and other fantasy creatures, with blood, gore and dismemberment. Gore can be reduced or turned off in the options."
+    }
+  },
+  "5524540": {
+    "type": "dlc",
+    "name": "ARK Galaxy Wars",
+    "steam_appid": 5524540,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "Blast off into outer-space with ARK Galaxy Wars! Pilot a heavy VTOL Dropship, beam lost tames home with the Creature Recall Beacon, and suit up in space-marine Power Suit &amp; Rifle skins for deep-space survival, and more!",
+    "fullgame": {
+      "appid": "2399830",
+      "name": "ARK: Survival Ascended"
+    },
+    "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Danish, Dutch, Japanese, Korean, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524540/85d2eaf726d7890cfc74a32d683a54972616b160/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524540/a31befae3f599a32346a16d4a9bebbb7a77e8dd6/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524540/a31befae3f599a32346a16d4a9bebbb7a77e8dd6/capsule_184x69.jpg",
+    "website": "http://www.playark.com",
+    "developers": [
+      "Studio Wildcard"
+    ],
+    "publishers": [
+      "Studio Wildcard",
+      "Snail Games USA"
+    ],
+    "packages": [
+      1905416
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy ARK Galaxy Wars",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      9,
+      17,
+      20,
+      21,
+      22,
+      24,
+      27,
+      28,
+      36,
+      38,
+      39,
+      44,
+      47,
+      48,
+      49,
+      62
+    ],
+    "genres": [
+      1,
+      3,
+      23,
+      25,
+      29
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "10 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://support.survivetheark.com/hc/en-us",
+      "email": "support@studiowildcard.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5524540",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5524540",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5524800": {
+    "type": "game",
+    "name": "Poop Arcade",
+    "steam_appid": 5524800,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "I made this arcade for myself to quit doom scrolling on the toilet. 33 cozy little games - runners, retro classics, calculator games, solitaire and card games - in one warm bathroom stall. Every game saves when you leave. No ads. No feed. Just fun until you're done.",
+    "supported_languages": "English",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524800/602ea2c8968e338f76c1eca7f43c452bca6bf32d/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524800/e7e27d634b1686874270c6cf691174047d5eaee8/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524800/e7e27d634b1686874270c6cf691174047d5eaee8/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "JustRite Games LLC"
+    ],
+    "publishers": [
+      "JustRite Games LLC"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      28,
+      60,
+      62
+    ],
+    "genres": [
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "",
+      "email": "justritegames@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5524800",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524800/6bd7b1d6c7f672a11e6991ebbd3d7de9443832a1/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5525850": {
+    "type": "game",
+    "name": "Lunar Legend",
+    "steam_appid": 5525850,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "A little guardian robot explores a dark, hollow moon on foot, then takes to the sky as a starfighter. Explore ten areas, open old locks and fly bullet-hell Corridors to face 35 bosses in a cozy action-adventure shooter.",
+    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525850/b4db347f198aa83160d10e8fa53bcf3cbd6510f3/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525850/2283b14a1514adba955f30a2b2bcb966df7e62b1/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525850/2283b14a1514adba955f30a2b2bcb966df7e62b1/capsule_184x69.jpg",
+    "website": "https://www.velvetvoxel.com/",
+    "developers": [
+      "Velvox"
+    ],
+    "publishers": [
+      "Velvet Voxel LLC"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      22,
+      23,
+      28,
+      60,
+      62,
+      67,
+      68,
+      74,
+      75,
+      78
+    ],
+    "genres": [
+      1,
+      23,
+      25
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "28 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://www.velvetvoxel.com/",
+      "email": "support@velvetvoxel.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5525850",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525850/ba7e251f1cc5eb553758464e69000c8de8948dc2/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
     }
   }
 }

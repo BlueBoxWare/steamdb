@@ -785,7 +785,7 @@
     "platforms": {
       "windows": true,
       "mac": false,
-      "linux": false
+      "linux": true
     },
     "categories": [
       1,
@@ -13401,7 +13401,6 @@
     "is_free": false,
     "controller_support": "full",
     "dlc": [
-      4794460,
       5008060
     ],
     "short_description": "Trine 6: Together in Time is a co-op puzzle platformer for 1\u20134 players. Wit, timing, and teamwork collide as you solve perplexing puzzles, engage cunning creatures, and traverse perilous paths in the next adventure through Trine\u2019s iconic fairytale world.",
@@ -13415,12 +13414,6 @@
     ],
     "publishers": [
       "Cooldown Games Limited"
-    ],
-    "demos": [
-      {
-        "appid": 4794460,
-        "description": ""
-      }
     ],
     "package_groups": [],
     "platforms": {
@@ -13484,7 +13477,19 @@
     "publishers": [
       "WTT Development / \u308f\u305f\u305f\u958b\u767a"
     ],
-    "package_groups": [],
+    "packages": [
+      1044590
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy CrossPieces Arena",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -13509,8 +13514,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 14
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "10 Dec, 2026"
     },
     "support_info": {

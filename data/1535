@@ -1726,9 +1726,6 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "dlc": [
-      4919020
-    ],
     "short_description": "Archa is a 2D platformer all about movement, combat, exploration, and score! To complete a level, you must gather a certain amount of points, and find the exit. Points are given by collecting and attacking enemies.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606910/e00c1eeb7dc5775aa1d7560eb20a40692e2e5d4b/header.jpg",
@@ -1740,12 +1737,6 @@
     ],
     "publishers": [
       "OPagel"
-    ],
-    "demos": [
-      {
-        "appid": 4919020,
-        "description": ""
-      }
     ],
     "package_groups": [],
     "platforms": {
@@ -1762,9 +1753,7 @@
       55,
       57,
       62,
-      66,
       67,
-      69,
       74,
       75,
       80
@@ -1776,7 +1765,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Q4 2026"
+      "date": "17 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -5923,7 +5912,7 @@
     "steam_appid": 4606410,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Explore space, find hidden objects and beat your high score - while trying not to drown in the nuclear waste you produce! Research technology, manage your resources and achieve extra goodies with galactic events!",
+    "short_description": "Explore space, find hidden objects and beat your high score in this esoteric resource management puzzle! Fling radioactive waste into orbit and enjoy the meditative sounds of space exploitation.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606410/b906938fb3426eac09e2a4a06a84a42f2f951ef4/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606410/d5bd05b5a25ee9e6fc0a5b152703259ece59ff86/capsule_231x87.jpg",
@@ -5935,7 +5924,19 @@
     "publishers": [
       "Uranium Candy"
     ],
-    "package_groups": [],
+    "packages": [
+      1605069
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Waste No Space",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -5960,8 +5961,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 23
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "11 Dec, 2026"
     },
     "support_info": {
@@ -7041,8 +7045,8 @@
     "short_description": "Pilot your small ship to mine asteroids for ore, salvage starship wrecks for powerful gadgets and weapons, and return to your hauler to upgrade and repair. In this &quot;space-horror&quot; roguelike you'll encounter strange entities and anomalies in the dark void of space, and then, probably, die.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese, Hindi, Kazakh, Khmer, Persian, Serbian, Malay",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606060/d6c5cbd8e860764d5de02cc57330f0c9b9fc0215/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606060/a31e8164a0d6dcbef130ea2c40cb108f783b6b96/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606060/a31e8164a0d6dcbef130ea2c40cb108f783b6b96/capsule_184x69.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606060/74afa2e73de68c39e8386e3f8ff7427b895f63cb/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606060/74afa2e73de68c39e8386e3f8ff7427b895f63cb/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "Helmi Bastami (Flyborg.net)"
@@ -7064,6 +7068,7 @@
     "genres": [
       1,
       23,
+      25,
       28
     ],
     "release_date": {

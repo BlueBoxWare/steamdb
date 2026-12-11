@@ -2651,8 +2651,8 @@
     ],
     "platforms": {
       "windows": true,
-      "mac": false,
-      "linux": false
+      "mac": true,
+      "linux": true
     },
     "categories": [
       2,
@@ -2667,7 +2667,7 @@
     },
     "support_info": {
       "url": "",
-      "email": "smmarat@gmail.com"
+      "email": "contact@smarstudio.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4961310",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4961310",
@@ -8705,6 +8705,13 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
+    "dlc": [
+      4967400,
+      4967410,
+      4967420,
+      4967430,
+      4967440
+    ],
     "short_description": "Embark on an epic fantasy JRPG in Alphadia F, the remake of Alphadia IV. Explore Valhalard, uncover the mystery of six fallen crystals, and save four kingdoms in strategic turn-based battles. Master the energi system, character progression, cooking, and classic anime-style RPG adventure.",
     "supported_languages": "English, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961100/264f58e011438f14fe630d47c7128486f47bf02d/header.jpg",
@@ -8717,7 +8724,19 @@
     "publishers": [
       "KEMCO"
     ],
-    "package_groups": [],
+    "packages": [
+      1721552
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Alphadia F",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -8737,8 +8756,11 @@
       25,
       28
     ],
+    "achievements": {
+      "total": 32
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "10 Dec, 2026"
     },
     "support_info": {
@@ -9615,8 +9637,8 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Run an MMORPG guild in this incremental management game. Recruit new members, upgrade your guild, promote leaders to automate the busywork, and grind for the best gear. All to earn the Server-First achievements for every raid.",
-    "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Simplified Chinese, Russian<br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961370/fd2926d45505d622566dd612db3b7c7f94f77a29/header.jpg",
+    "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Simplified Chinese, Russian, Polish, Spanish - Latin America, Turkish<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961370/36e0b642722d88827f452263233fd189c6357761/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961370/367d883528ed62170efef661f8a9fdf38cab2c8b/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961370/367d883528ed62170efef661f8a9fdf38cab2c8b/capsule_184x69.jpg",
     "website": "https://71a0442f.sibforms.com/serve/MUIFAGR2MoU5PeZ2bn8oBuypY__QnHaYdhBc98EAp_NjxZGccJl2IPJfq3uFLYmNyh2Kd6ppUSEEbFgJhNGJwnMjLuW9-gkdM2W_gSUT_Vtgy6jdmnTK7zn3O6aaagNIgxkKpw7kOOVEnKnbVq8oURg9n5hhtfF6yZqK9gCjobq91HRA26awVVPNx4j9o4IKt8jlKu7fjYEwFKeeHg==",
@@ -9625,6 +9647,12 @@
     ],
     "publishers": [
       "GrimnirDotDev"
+    ],
+    "demos": [
+      {
+        "appid": 5612900,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -9636,6 +9664,7 @@
       2,
       22,
       23,
+      25,
       62,
       68,
       74,

@@ -1156,7 +1156,8 @@
     "controller_support": "full",
     "dlc": [
       4805740,
-      5330670
+      5330670,
+      5810270
     ],
     "short_description": "RUNZ is a top-down roguelite arena shooter where every bullet in your magazine matters. Draft bullets like an auto-battler, combine three of a kind, stack synergies and upgrade your gun to survive 20 waves.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Dutch, Indonesian, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese, Turkish, Ukrainian",
@@ -1176,7 +1177,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1637094
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy runz",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -1202,8 +1215,11 @@
       1,
       23
     ],
+    "achievements": {
+      "total": 96
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "10 Dec, 2026"
     },
     "support_info": {
