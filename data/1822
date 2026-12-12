@@ -3074,7 +3074,7 @@
     },
     "support_info": {
       "url": "https://opinionampgames.com",
-      "email": ""
+      "email": "request@opinionampgames.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5467840",
     "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467840/1bb6cc0b3f474a7d75119417e5914cf49bf47361/page_bg_raw.jpg",
@@ -3842,7 +3842,7 @@
     "steam_appid": 5467120,
     "required_age": 0,
     "is_free": false,
-    "short_description": "GEARSMITH is a 99% AI-generated pixel-art action roguelike with 1 to 4 player co-op. Fight from the cellars to the desert with 50+ weapons, each with its own way to fight. Take the gear you find to the forge, socket runes into it and upgrade it into an artifact.",
+    "short_description": "GEARSMITH is a 99% AI made roguelite with 1 to 4 player co-op. Fight from the cellars to the desert with 50+ weapons, each with its own way to fight. Take the gear you find to the forge, socket runes into it and upgrade it into an artifact.",
     "supported_languages": "English, Simplified Chinese, French, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Russian, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/6a3f567bef3a68323140ec3882428492e83c03d8/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/9fbc32987f6ef141cd0fc271dfb7ec942750a2d5/capsule_231x87.jpg",
@@ -3860,7 +3860,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1886368
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy GEARSMITH",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -3879,11 +3891,16 @@
     ],
     "genres": [
       1,
+      2,
       3,
-      23
+      23,
+      25
     ],
+    "achievements": {
+      "total": 24
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "11 Dec, 2026"
     },
     "support_info": {
@@ -6662,6 +6679,59 @@
         5
       ],
       "notes": "The game features sudden ghost appearances, tense pursuits in dark rooms, claw attacks, and scenes of human characters transforming into ghosts."
+    }
+  },
+  "5467700": {
+    "type": "game",
+    "name": "Typing Platforms",
+    "steam_appid": 5467700,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Type your way out of danger and progress through the perilous 30 levels of the dungeon of Typing Platforms. Each new level brings new challenges and surprises that you have to overcome.",
+    "supported_languages": "English",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467700/8c052972fbb66f64c95e433e20cfdc9918af2311/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467700/45a5ab12aa3fd01a8cc7cc28cc8b7bb66601b69e/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467700/45a5ab12aa3fd01a8cc7cc28cc8b7bb66601b69e/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "cip"
+    ],
+    "publishers": [
+      "cip"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      62,
+      66,
+      67,
+      68,
+      74,
+      75
+    ],
+    "genres": [
+      25
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "2027"
+    },
+    "support_info": {
+      "url": "",
+      "email": "cip.games22@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5467700",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467700/f92ff2d325685e134700ca639addf5bb9fd227e1/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [
+        5
+      ],
+      "notes": "The game features cartoon violence, with pixel art graphic representation of various dangerous weapons (like saws, spikes, arrows, etc.). These weapons will instantly eliminate the player upon contact. Expect the audio that plays upon impact to depict a fairly gruesome hit."
     }
   }
 }

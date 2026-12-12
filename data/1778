@@ -2140,7 +2140,7 @@
     "steam_appid": 5336140,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A musical match-three with 3D toy puppies. Every match plays a note, every park hides a secret gate to a treasure burrow of rare dogs, and your pup walks a glowing island map from Clover Meadow to the Snowy Pines. No timers, no lives, no ads.",
+    "short_description": "Match toy puppies and make music in a cozy match-three across 35 parks on a hand-painted island. Every combo bursts in its own dynamic font, from neon to bubble tea to chrome. Unlock fonts in a skill tree, collect them on an achievement board, and play offline at your own pace.",
     "supported_languages": "English, Japanese, Simplified Chinese, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336140/079f4e5cffdcb658d319e5d293f273b37e8decc1/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336140/4bf0fe7aba154a13afccbc64cced9ebe2a0fcdaa/capsule_231x87.jpg",
@@ -2447,6 +2447,9 @@
     "steam_appid": 5336030,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5357580
+    ],
     "short_description": "A calm koi-breeding tycoon with real genetics. Pair your best koi, judge the fry, grow a farm of ponds, win shows and auctions \u2014 and raise the koi your grandfather only dreamed of.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336030/33453101defc47dfa710f81280eba1b45fa31332/header.jpg",
@@ -2458,6 +2461,12 @@
     ],
     "publishers": [
       "Nukeborn Studio"
+    ],
+    "demos": [
+      {
+        "appid": 5357580,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -4907,7 +4916,7 @@
     "dlc": [
       5357740
     ],
-    "short_description": "Compete for immunity, build alliances, and navigate desire in an uncensored adult reality-show strategy game. Sixteen castaways share one island, but staying wanted is how you stay in. At council, the relationships you built can decide whether you survive the night.",
+    "short_description": "Sixteen castaways. Two rival tribes. Survive the full 15-episode season across 60+ beach challenges, build secret alliances, unlock over 440 explicit scene setups, and stay wanted at the council wall in an uncensored adult reality-show strategy game.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336580/577e73dc2404adc4e310f79b4746edf87d9dcdd9/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5336580/e26175f0200e90c55c91148640fd892818741b37/capsule_231x87.jpg",
@@ -4925,7 +4934,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1844002
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Hole Survivor : Isla Caliente",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4942,9 +4963,12 @@
       2,
       4
     ],
+    "achievements": {
+      "total": 48
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "4 Dec, 2026"
+      "coming_soon": false,
+      "date": "11 Dec, 2026"
     },
     "support_info": {
       "url": "",
