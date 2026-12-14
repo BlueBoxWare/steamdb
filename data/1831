@@ -1673,7 +1673,7 @@
     "steam_appid": 5493090,
     "required_age": 0,
     "is_free": false,
-    "short_description": "An idle collecting game where no two finds are alike. Pick a world, press EXPLORE, and every artifact comes out with its own rarity, finish and preservation. 119 artifacts, 8 finishes, 18 worlds and a player Market. Any roll can be the one.",
+    "short_description": "An idle collecting game where no two finds are alike. Pick a world and turn on exploration, then let the search run with the game minimized or watch your desktop companion dig in a corner of your screen. Close the game and it stops. 119 artifacts, 8 finishes, 18 worlds and a player Market.",
     "supported_languages": "English, French, Italian, Spanish - Spain, Simplified Chinese, Korean, Portuguese - Portugal, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493090/7798096c58377ff46bf4fb48ca7dc40a58bd60d6/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493090/b423b005755504e0d6d4b903a9c721a467246d0e/capsule_231x87.jpg",
@@ -2466,7 +2466,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1895923
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Tiny Trouble",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -2497,9 +2509,12 @@
       9,
       23
     ],
+    "achievements": {
+      "total": 40
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Q4 2026"
+      "coming_soon": false,
+      "date": "13 Dec, 2026"
     },
     "support_info": {
       "url": "https://elsewaystudios.com/contact/",
@@ -3219,7 +3234,7 @@
   },
   "5493950": {
     "type": "game",
-    "name": "FrameCinema",
+    "name": "FrameCinema VR Media Player",
     "steam_appid": 5493950,
     "required_age": 0,
     "is_free": false,
@@ -3241,7 +3256,7 @@
     "package_groups": [
       {
         "name": "default",
-        "title": "Buy FrameCinema",
+        "title": "Buy FrameCinema VR Media Player",
         "description": "",
         "save_text": "",
         "display_type": 0,
@@ -4365,6 +4380,12 @@
     "publishers": [
       "DELIGHT_GamaDev"
     ],
+    "demos": [
+      {
+        "appid": 5582070,
+        "description": ""
+      }
+    ],
     "package_groups": [],
     "platforms": {
       "windows": true,
@@ -4383,7 +4404,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Coming soon"
+      "date": "21 Feb, 2027"
     },
     "support_info": {
       "url": "",
@@ -6638,7 +6659,7 @@
     "steam_appid": 5494290,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Deploy your fleets and conquer the stars in this fast paced 6v6 multiplayer RTS.\u00a0",
+    "short_description": "Conquer the nebula one star at a time. A fast-paced RTS where you send fleets from star to star, build on what you capture, and outplay rivals with wormholes, alien Leviathans and supernovas. Up to 6v6 online, or against bots.",
     "supported_languages": "English, French, German, Spanish - Spain, Japanese, Portuguese - Brazil, Russian, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494290/c0c5dcfd1ff57d272e0a127bf6bef9f9f422c44a/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494290/dd79ab93e8479dba61514f35464435f2692c43f5/capsule_231x87.jpg",
@@ -7357,6 +7378,64 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5493820",
     "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493820/fb01e04b4fc6c6c1acca5dafb0815668e9704f48/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5494390": {
+    "type": "game",
+    "name": "Robot Invasion",
+    "steam_appid": 5494390,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Robot Invasion is a tower defense strategy game where you program how your weapons move to fight overwhelming swarms of robots! Build your defenses, eliminate the invaders, and defend your bases.",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Danish, Indonesian, Japanese, Korean, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494390/56dec1495de079516af67eeb06095d0a2afca041/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494390/3b93619e919239fb2ce7abc4114f3714be7a7121/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494390/3b93619e919239fb2ce7abc4114f3714be7a7121/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "Ali Boukeroui"
+    ],
+    "publishers": [
+      "MXSGames"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      22,
+      23,
+      62,
+      66,
+      67,
+      68,
+      74,
+      76,
+      78,
+      80,
+      82
+    ],
+    "genres": [
+      2,
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Q1 2027"
+    },
+    "support_info": {
+      "url": "",
+      "email": "hellomxsgames@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5494390",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494390/4d316386260731a13bea1cc6dc4321917bc91738/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null

@@ -4452,9 +4452,12 @@
     "steam_appid": 5085730,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5233240
+    ],
     "short_description": "A cozy medieval inn-management sim. Build your inn, brew your ale, set your prices, and take care of your guests. Grow your reputation and business while balancing happy patrons and rising costs to turn a quiet roadside stop into a legendary landmark.",
-    "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085730/140cef2456ad1d1dffc93cbc0930c99d77c635e2/header.jpg",
+    "supported_languages": "English",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085730/773855b4eb71be432fc864d9f06cf2e62664a966/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085730/c3c8e79e87ad5a00e9380f697b9ee22639444dba/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5085730/c3c8e79e87ad5a00e9380f697b9ee22639444dba/capsule_184x69.jpg",
     "website": "https://impress.games/press-kit/grey-mount-studio/innkeeping",
@@ -4464,7 +4467,25 @@
     "publishers": [
       "Grey Mount Studio"
     ],
-    "package_groups": [],
+    "demos": [
+      {
+        "appid": 5233240,
+        "description": ""
+      }
+    ],
+    "packages": [
+      1762245
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Innkeeping",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4481,7 +4502,7 @@
       28
     ],
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "14 Dec, 2026"
     },
     "support_info": {
