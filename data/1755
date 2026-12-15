@@ -5070,15 +5070,16 @@
     "steam_appid": 5267850,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Halloween comes to Porthole, featuring a haunted new look for your lobby. Get ready to trick or treat with your friends in style!",
+    "controller_support": "full",
+    "short_description": "Give Porthole a Halloween look with five haunted backgrounds, illustrated badges and two animated name styles.",
     "fullgame": {
       "appid": "4963920",
       "name": "Porthole - Local Port Sharing"
     },
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/3e6443ac45a5854a495f9bf39ad316fe0692ab02/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/fd6d51e6fe53cdfb309c87ec10e6a953fe76afab/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/fd6d51e6fe53cdfb309c87ec10e6a953fe76afab/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/d7cc19678e2de86488c35912fb861c9b197ac21c/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/f8adf16c28818b355fc1d7eb44f3ffad0699de42/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/f8adf16c28818b355fc1d7eb44f3ffad0699de42/capsule_184x69.jpg",
     "website": "https://porthole.sestudio.org/",
     "developers": [
       "SeStudio",
@@ -5108,6 +5109,8 @@
     "categories": [
       21,
       23,
+      28,
+      59,
       64,
       74,
       79,
@@ -5128,7 +5131,7 @@
       "email": "support@sestudio.org"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5267850",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/2f2dea496c2026416e58a9c3b69e0b34b6fe9d5c/page_bg_raw.jpg",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267850/6b46e8f7ef824dd30c078c4b000c82aca75549e2/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
@@ -5555,7 +5558,7 @@
     "steam_appid": 5267840,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Classic Klondike solitaire that shrinks into a small window in the corner of your screen, so you can play while you work. One shared deal a day, plus 500 deals checked to be winnable, with hints when you get stuck. Buy it once. No ads, no microtransactions.",
+    "short_description": "Classic Klondike solitaire with a desktop pet. Tuck the table away and Pip the corgi or Twinkle the star sits in a corner of your screen while you work, or shrink the table into a small window when you want to play. Daily deals, solvable deals and hints. Buy once, no ads.",
     "supported_languages": "English, Japanese, Simplified Chinese, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267840/ab8d640ab8b357a801df9665a6d02f7ec7d77cef/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267840/f31f1b89a900e44c2dd35c94384e3f3adbe90f0c/capsule_231x87.jpg",
@@ -6367,7 +6370,19 @@
     "publishers": [
       "SeStudio Publishing"
     ],
-    "package_groups": [],
+    "packages": [
+      1821636
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Porthole - Winter Theme Pack",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -6389,8 +6404,8 @@
       60
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "December 2026"
+      "coming_soon": false,
+      "date": "14 Dec, 2026"
     },
     "support_info": {
       "url": "https://porthole.sestudio.org/issues",

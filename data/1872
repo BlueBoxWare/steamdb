@@ -672,7 +672,7 @@
     "steam_appid": 5617520,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Play Go (Baduk, Weiqi) against AI from 20 kyu to 9 dan. Get hints and live analysis, solve 1,800+ classic tsumego, and choose from 13 boards and 39 stone sets in 2D or 3D. Includes Gomoku on the same 19\u00d719 board, with three rule sets and five AI levels.",
+    "short_description": "Play Go (Baduk, Weiqi) against an AI that plays like a real person of your rank, from 20 kyu to 9 dan. Get hints and live analysis, solve 1,800+ classic tsumego, and replay 156 classic games with the AI's view. 2D or 3D, 13 boards, 39 stone sets. Includes Gomoku.",
     "supported_languages": "English, Japanese, Korean, Simplified Chinese, Traditional Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617520/67804da636bcddad066acf99d411a29c48c5a856/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617520/b5b261473034c2ff0228c5c386f018bb19a7cfc6/capsule_231x87.jpg",
@@ -1582,11 +1582,11 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Run an AI company in the wildest race in tech. Survive a congressional grilling, chase your own runaway robot through Chinatown, smuggle chips under frozen fish, outfly helicopters in a flying sports car and ship three thousand robots to Mars. Every choice rewrites the ending.",
-    "supported_languages": "English<strong>*</strong>, Simplified Chinese<strong>*</strong>, French, Italian, German, Spanish - Spain, Indonesian, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Spanish - Latin America, Traditional Chinese, Turkish, Ukrainian, Vietnamese<br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/30a31f224f8c0cd8f9caf89bcd89d577b15f58f5/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/943ea761349496d597e860554ffd1180e2af0b0e/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/943ea761349496d597e860554ffd1180e2af0b0e/capsule_184x69.jpg",
+    "short_description": "A roguelike where poker hands summon an army. A pair raises archers, a straight sends pikemen, a full house calls a giant and a royal flush brings a golden dragon. Pull the slot machine for tactics cards, stack them up and build a different army every run.",
+    "supported_languages": "English, Simplified Chinese",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/e699b4576c0ab1c67199d4c300333b49084d66cb/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/2065d9f75331bce648d7e40ac59fb80983fc3569/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/2065d9f75331bce648d7e40ac59fb80983fc3569/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "Funcity"
@@ -1594,32 +1594,56 @@
     "publishers": [
       "Funcity"
     ],
-    "package_groups": [],
+    "demos": [
+      {
+        "appid": 5616360,
+        "description": ""
+      }
+    ],
+    "packages": [
+      1935809
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Cards Battle",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
-      "mac": false,
+      "mac": true,
       "linux": false
     },
     "categories": [
       2,
+      22,
+      23,
       28,
       62
     ],
     "genres": [
+      2,
+      4,
       23,
-      25,
       70
     ],
+    "achievements": {
+      "total": 30
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "4 Dec, 2026"
+      "coming_soon": false,
+      "date": "14 Dec, 2026"
     },
     "support_info": {
       "url": "https://steamcommunity.com/app/5616350/discussions",
       "email": "funcitysayhello@gmail.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5616350",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/c85fefb03ff65635432747b784078e9bb55280b9/page_bg_raw.jpg",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616350/7fe1b8332536d451090d57fd882e6c746a401627/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
@@ -5118,16 +5142,19 @@
       37,
       38,
       39,
+      43,
       44,
       47,
       48,
       49,
+      52,
       53,
       55,
       56,
       57,
       58,
       62,
+      63,
       64,
       66,
       67,
@@ -5144,7 +5171,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "December 2026"
+      "date": "4 Jan, 2027"
     },
     "support_info": {
       "url": "",
@@ -6575,6 +6602,109 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5617210",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5617210",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5616650": {
+    "type": "game",
+    "name": "Go There, Build That",
+    "steam_appid": 5616650,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Write code. Command a thousand drones. Build a factory that builds itself. A factory automation game where every item is carried by a drone running a program you wrote in a small Python-like language. You never start from a blank page.",
+    "supported_languages": "English, French, German, Spanish - Spain, Simplified Chinese, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Turkish, Ukrainian, Portuguese - Portugal, Spanish - Latin America",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616650/47649990c4e11c142f7b51ac2cb5032d8c9a10a5/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616650/8b50703c528b5f44a37d4d148414ba5a9f1c2c71/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616650/8b50703c528b5f44a37d4d148414ba5a9f1c2c71/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      " Phil.overflow"
+    ],
+    "publishers": [
+      " Phil.overflow"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      22,
+      23,
+      62,
+      64,
+      67,
+      68,
+      69,
+      74,
+      79,
+      80
+    ],
+    "genres": [
+      2,
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVH7S0yvgj_QmdGLhegr--lXMGOFpn7rIuZ6tS7vXFbHhROA/viewform",
+      "email": ""
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5616650",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616650/7d0ed32997ec3917d271fa2dd3936afb3216133d/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5617380": {
+    "type": "game",
+    "name": "SpaceExplorationSimulator",
+    "steam_appid": 5617380,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "A space explorer arrived on an alien world. This world was different from the ones he had seen before. Here, he observed various shapes of alien creatures and gradually learned to get along with them.",
+    "supported_languages": "English",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617380/01af9ae368c0604cf8e2098bc86a39eac5a9ccf5/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617380/c5259c932bd3ba096b320b7ecc8f5f9da1296f86/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617380/c5259c932bd3ba096b320b7ecc8f5f9da1296f86/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "HeavyArmor"
+    ],
+    "publishers": [
+      "HeavyArmor"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      62
+    ],
+    "genres": [
+      25
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "",
+      "email": "heavyarmoremail@163.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5617380",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5617380",
     "content_descriptors": {
       "ids": [],
       "notes": null

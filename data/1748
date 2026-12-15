@@ -1856,7 +1856,7 @@
     "required_age": 0,
     "is_free": true,
     "short_description": "Describe a game and the AI builds it: the code, the art, the music, a world you can play in minutes. Change it with another sentence, or open the code and edit it yourself. Over thirty original games ship with it, every one remixable, every one shareable with a link.",
-    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Indonesian, Japanese, Korean, Polish, Russian, Spanish - Latin America, Traditional Chinese, Dutch, Norwegian, Portuguese - Brazil, Portuguese - Portugal, Swedish, Turkish, Vietnamese<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245740/f89f8fae9465f62107616566f8f321331964d005/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245740/963e5ce3cd71a74523ef5e0f8deef83a174c5369/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245740/963e5ce3cd71a74523ef5e0f8deef83a174c5369/capsule_184x69.jpg",
@@ -1869,8 +1869,8 @@
     ],
     "package_groups": [],
     "platforms": {
-      "windows": true,
-      "mac": true,
+      "windows": false,
+      "mac": false,
       "linux": true
     },
     "categories": [
@@ -1878,6 +1878,7 @@
       2,
       9,
       17,
+      18,
       24,
       27,
       35,
@@ -1886,7 +1887,8 @@
       38,
       39,
       44,
-      49
+      49,
+      62
     ],
     "genres": [
       1,
@@ -2951,7 +2953,7 @@
       5383330
     ],
     "short_description": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI soldier system to the genre. Set in the modern day, it has three factions (West, East and Rebels) fighting it out from advanced trench warfare to urban combat to the desert plains.",
-    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "supported_languages": "English<strong>*</strong>, Simplified Chinese<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/f458f42ddd411d9afcea778648d79fbbeff4a6b2/capsule_184x69.jpg",
@@ -2962,7 +2964,25 @@
     "publishers": [
       "RBGames"
     ],
-    "package_groups": [],
+    "demos": [
+      {
+        "appid": 5592220,
+        "description": ""
+      }
+    ],
+    "packages": [
+      1814646
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Defilade",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -2982,7 +3002,7 @@
       70
     ],
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "15 Dec, 2026"
     },
     "support_info": {
@@ -3032,6 +3052,8 @@
     },
     "categories": [
       2,
+      22,
+      23,
       28,
       62
     ],
@@ -8298,6 +8320,57 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5246030",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5246030",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5244040": {
+    "type": "game",
+    "name": "Ali Adventures",
+    "steam_appid": 5244040,
+    "required_age": 0,
+    "is_free": false,
+    "dlc": [
+      5244410
+    ],
+    "short_description": "Run, jump, and hunt for treasure in 100 colorful platform levels inspired by Oman. Master moving platforms, choose your difficulty, and play in English or Arabic. Try 20 levels in the free demo; one purchase includes the full adventure.",
+    "supported_languages": "English, Arabic",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244040/96172f31542d563f240e3ce135d3da5946552137/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244040/2cf4b3b0e7f2e6abb8eb5362c7733e1127cba170/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244040/2cf4b3b0e7f2e6abb8eb5362c7733e1127cba170/capsule_184x69.jpg",
+    "website": "https://moriaat.com",
+    "developers": [
+      "MORIAAT LLC"
+    ],
+    "publishers": [
+      "MORIAAT LLC"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      62
+    ],
+    "genres": [
+      4,
+      23,
+      25
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://moriaat.com/support.html",
+      "email": "support@moriaat.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5244040",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5244040",
     "content_descriptors": {
       "ids": [],
       "notes": null
