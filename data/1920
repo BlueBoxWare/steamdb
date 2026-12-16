@@ -60,7 +60,7 @@
     "steam_appid": 5762140,
     "required_age": 0,
     "is_free": false,
-    "short_description": "The world ended; the roads didn't. You are a desert convoy's mechanic. At the rear ramp of a moving workshop you inspect, haggle, patch and work out who in the queue is lying, a few work hours per stop, while an unstoppable road-clearing machine closes in.",
+    "short_description": "The world ended. The shop opens at every stop. Run a trading post from the back of a desert convoy in this story-driven shopkeeping sim. Test suspect goods, haggle with regulars and keep the trucks rolling. A debt you settle today could decide who gets water down the road.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762140/497abdb72e57b467fcded0ab163e405fadce0232/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762140/aebcdb08f307fba53fa3b4bc8de539938935405e/capsule_231x87.jpg",
@@ -72,7 +72,19 @@
     "publishers": [
       "e-ntegration"
     ],
-    "package_groups": [],
+    "packages": [
+      1981760
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Geargrave Probably Salvaged",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -92,9 +104,12 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 24
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "January 2027"
+      "coming_soon": false,
+      "date": "16 Dec, 2026"
     },
     "support_info": {
       "url": "https://github.com/BulloRosso/geargrave-outlands-support",

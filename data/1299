@@ -11226,15 +11226,15 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Ride like the legends of the frontier with the Wind Spirit DLC! This unique horse, painted in vibrant American Indigenous motifs, will pass its striking look to its offspring\u2014carrying the spirit of the open plains for generations",
+    "short_description": "Ride across the frontier with Wind Spirit, a rare Tier 3 horse with vivid markings and a permanent +7% speed bonus. Build a stable at your ranch to ride Wind Spirit. Foals can inherit the horse\u2019s distinctive coat.",
     "fullgame": {
       "appid": "2730970",
       "name": "Westland Survival"
     },
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Czech, Indonesian, Japanese, Korean, Polish, Portuguese - Portugal, Russian, Simplified Chinese, Thai, Traditional Chinese, Turkish, Vietnamese, Hindi, Persian",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/d83fa670664b123817eb282a4cc6074bb025cf62/header.jpg?t=1759327235",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/1ab75532c0bb0ecd7bd352242dc5a02d94c9d968/capsule_231x87.jpg?t=1759327235",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/1ab75532c0bb0ecd7bd352242dc5a02d94c9d968/capsule_184x69.jpg?t=1759327235",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/d83fa670664b123817eb282a4cc6074bb025cf62/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/1ab75532c0bb0ecd7bd352242dc5a02d94c9d968/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/1ab75532c0bb0ecd7bd352242dc5a02d94c9d968/capsule_184x69.jpg",
     "website": "https://westland-survival.com/",
     "drm_notice": "https://heliogames.com/privacy-policy",
     "developers": [
@@ -11251,7 +11251,6 @@
         "name": "default",
         "title": "Buy Westland Survival - Wind Spirit",
         "description": "",
-        "selection_text": "Select a purchase option",
         "save_text": "",
         "display_type": 0,
         "is_recurring_subscription": "false"
@@ -11270,7 +11269,12 @@
       28,
       35,
       36,
-      49
+      49,
+      55,
+      56,
+      57,
+      58,
+      62
     ],
     "genres": [
       1,
@@ -11287,29 +11291,11 @@
       "url": "https://support.westland-survival.com/hc/en-us",
       "email": "info@heliogames.\u0441om"
     },
-    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3897410?t=1759327235",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/4cbf16326971319179fd70d8498e93089be3c517/page_bg_raw.jpg?t=1759327235",
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3897410",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3897410/4cbf16326971319179fd70d8498e93089be3c517/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
-    },
-    "ratings": {
-      "dejus": {
-        "rating_generated": "1",
-        "rating": "14",
-        "required_age": "14",
-        "banned": "0",
-        "use_age_gate": "0",
-        "descriptors": "Viol\u00eancia"
-      },
-      "steam_germany": {
-        "rating_generated": "1",
-        "rating": "16",
-        "required_age": "16",
-        "banned": "0",
-        "use_age_gate": "0",
-        "descriptors": "Drastische Gewalt\nAlkohol / Tabak"
-      }
     }
   },
   "3897420": {
@@ -13484,7 +13470,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1370662
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Super Money Ring",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -13503,8 +13501,8 @@
       9
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "15 Dec, 2026"
     },
     "support_info": {
       "url": "",
