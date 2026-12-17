@@ -2284,7 +2284,7 @@
     "steam_appid": 5093260,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Everything you need for your stream, in one app. Set up chat overlays, text-to-speech, captions, stream effects, and more, add them to OBS in one click, catch problems while you're live, and review your stream afterwards.",
+    "short_description": "Live captions and chat translation for Twitch streamers on OBS. Speak in your language and viewers read subtitles in theirs, foreign-language chat gets translated, and after the stream you can see where viewers left, with the chat and VOD from that moment. One-time purchase, no subscription.",
     "supported_languages": "English, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093260/0709bd514335f8b1f4d7f8f0c5f0dd228983c072/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093260/13bb217df2579f7108b177594a1413de05bb64f2/capsule_231x87.jpg",
@@ -7870,7 +7870,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1764877
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy HUEMBLEM",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -7896,8 +7908,11 @@
     "genres": [
       4
     ],
+    "achievements": {
+      "total": 10
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "17 Dec, 2026"
     },
     "support_info": {
