@@ -780,7 +780,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Run a tennis academy: scout 13-year-old prospects whose ceiling you can't see, plan their season week by week across a 52-week tour and take them all the way to a Grand Slam title. The full game, no ads and no microtransactions.",
-    "supported_languages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Korean, Dutch, Indonesian, Japanese, Polish, Portuguese - Brazil, Russian, Thai, Turkish, Vietnamese, Arabic, Catalan, Basque, Hindi, Czech",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Korean, Dutch, Indonesian, Japanese, Polish, Portuguese - Brazil, Russian, Thai, Turkish, Vietnamese, Arabic, Catalan, Basque, Hindi, Czech, Danish, Finnish, Greek, Hungarian, Malay, Norwegian, Romanian, Swedish, Ukrainian, Croatian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406910/4a5ce2f619e228ecc04884e493102d1616ff58d9/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406910/075ad28983bced12d1384057b2e73d6d7f667db9/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406910/075ad28983bced12d1384057b2e73d6d7f667db9/capsule_184x69.jpg",
@@ -2234,6 +2234,14 @@
     "steam_appid": 5407780,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5589550,
+      5589560,
+      5589570,
+      5589580,
+      5589590,
+      5589600
+    ],
     "short_description": "Sumi is a tiny pixel companion who lives on your desktop. Dress her up, take care of each other and fill an album with her photos. She notices the time of day, gets flustered when you poke her, and is always glad you came back.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407780/4463a4b9f80a2bedfa69d79d6bdf5dc59cb72e05/header.jpg",
@@ -2246,7 +2254,19 @@
     "publishers": [
       "Sumi Inc."
     ],
-    "package_groups": [],
+    "packages": [
+      1867030
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Sumi",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -2262,8 +2282,8 @@
       28
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "17 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -5072,7 +5092,7 @@
     "steam_appid": 5408210,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A first-person anomaly-hunting horror set in an abandoned Soviet panel block. Nothing wrong? Walk to the far elevator. Noticed something off? Turn back. One mistake sends you back to the first floor. Reach floor 8 without a single error to get out.",
+    "short_description": "You find yourself in an endless corridor of an old Soviet apartment block, hiding anomalies. Stay alert and be careful. Some things are better left unseen. Don't make mistakes, and find your way out.",
     "supported_languages": "English, German, Russian, Ukrainian, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408210/7625663e2c3453d8079fd8623f38026ee728e6e3/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408210/8437bb2d5ab6bed3343b18a30df11bf8c7eff5b0/capsule_231x87.jpg",
@@ -5136,6 +5156,12 @@
     ],
     "publishers": [
       "Late Night Favors"
+    ],
+    "demos": [
+      {
+        "appid": 5818210,
+        "description": ""
+      }
     ],
     "packages": [
       1866815
@@ -7277,6 +7303,64 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5407710",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5407710",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5408530": {
+    "type": "game",
+    "name": "Lithos: Sand to Silicon",
+    "steam_appid": 5408530,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Turn sand into processors in this first-person chip fab simulator. Grow crystals, saw wafers, draw masks and run a real cleanroom, then dice, bond and test your chips. Every step follows real semiconductor physics. Hire staff, win contracts, play solo or in co-op.",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Simplified Chinese, Indonesian, Traditional Chinese, Japanese, Korean, Portuguese - Portugal, Russian, Turkish, Greek",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/89d408ae68073cf289fced2b42dba5d29ef5b3a9/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/3b074ea1f3ec8596c83f412daf43ccfc6c9bc9e1/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/3b074ea1f3ec8596c83f412daf43ccfc6c9bc9e1/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "ZeroneStudios"
+    ],
+    "publishers": [
+      "ZeroneStudios"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      9,
+      22,
+      48,
+      62,
+      69,
+      74,
+      75,
+      76,
+      79
+    ],
+    "genres": [
+      4,
+      23,
+      28,
+      70
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Q1 2027"
+    },
+    "support_info": {
+      "url": "http://zeronestudios.com",
+      "email": ""
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5408530",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5408530",
     "content_descriptors": {
       "ids": [],
       "notes": null
