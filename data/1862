@@ -2336,6 +2336,9 @@
     "steam_appid": 5588000,
     "required_age": 0,
     "is_free": true,
+    "dlc": [
+      5842940
+    ],
     "short_description": "A chibi dark-fantasy squad idle looter that lives at the bottom of your desktop. Between work and study, spend your idle earnings to forge gear, build talents and runes, hatch pets, and team up online in co-op dungeons\u2014plus trade rare drops with other players in the in-game Trade House.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Ukrainian, Russian, Hungarian, Turkish, Czech, Japanese, Polish, Thai, Simplified Chinese, Traditional Chinese, Portuguese - Brazil, Portuguese - Portugal, Spanish - Latin America, Vietnamese, Korean",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588000/8d3b81fa72871a534a317a4d29895e54f85cebcc/header.jpg",
@@ -2357,8 +2360,8 @@
     "package_groups": [],
     "platforms": {
       "windows": true,
-      "mac": false,
-      "linux": false
+      "mac": true,
+      "linux": true
     },
     "categories": [
       1,
@@ -2989,7 +2992,7 @@
     "steam_appid": 5586710,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Return to the online world of Whispers in Akarra, redrawn in new pixel art. Start as a Mundane in the City of Hope, hunt with a fellowship, and grow into a Warrior, a Cleric or a Wizard in a land with guards, morale and a law of its own.",
+    "short_description": "Return to the online world of Whispers in Akarra, redrawn in new pixel art and grown past its old borders. Start as a Mundane in your deity's town, hunt with a fellowship, and grow into a Knight, a Druid or one of 33 other classes in a land with guards, morale and a law of its own.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586710/6565da0333f9c62efe46a4773d6b8ba86e67ff8e/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586710/f6a200af4817d41ebae6bc2944022e9b44e58d25/capsule_231x87.jpg",
@@ -3001,7 +3004,19 @@
     "publishers": [
       "DreamGlyph Studios"
     ],
-    "package_groups": [],
+    "packages": [
+      1925991
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Akarra Awakened",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -3028,8 +3043,8 @@
       70
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "19 Dec, 2026"
     },
     "support_info": {
       "url": "http://www.akarraawakened.com/",
@@ -3252,6 +3267,7 @@
     "steam_appid": 5586370,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "Roam as a buffalo through seven strange eras in this single-player action roguelite. Graze to survive, restore the prairie, and protect a growing herd. Face hunters, cryptids and visitors from above, then carry your surviving family home to the Wallow.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586370/9d9c6db03e6e17fd84d610ac28fff8539a2d4ba9/header.jpg",
@@ -3284,6 +3300,12 @@
     },
     "categories": [
       2,
+      28,
+      55,
+      56,
+      57,
+      58,
+      60,
       62
     ],
     "genres": [
@@ -3291,6 +3313,9 @@
       23,
       25
     ],
+    "achievements": {
+      "total": 9
+    },
     "release_date": {
       "coming_soon": false,
       "date": "11 Dec, 2026"
@@ -5782,6 +5807,7 @@
     },
     "categories": [
       2,
+      22,
       62
     ],
     "genres": [
@@ -5906,6 +5932,180 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5587970",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5587970",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5586140": {
+    "type": "game",
+    "name": "Chess Is a Lie",
+    "steam_appid": 5586140,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Your opponent is one move away from checkmate. You draw a Reverse. Chess is a Lie is a chaotic chess game where cards change the rules, ruin friendships, and turn brilliant strategies into terrible mistakes. Play casually or compete in Ranked.",
+    "supported_languages": "English, Italian, French, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Portugal, Russian, Simplified Chinese, Turkish, Ukrainian",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586140/dd0ccc1ab554a8d1bece0dad5225c9ff7b6c5e96/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586140/20f2da9367d7b990036b2e6178ffa4c853b97cf3/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586140/20f2da9367d7b990036b2e6178ffa4c853b97cf3/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "Noble Rat"
+    ],
+    "publishers": [
+      "Noble Rat"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      22,
+      23,
+      25,
+      36,
+      49,
+      62,
+      64,
+      68,
+      69,
+      74,
+      76,
+      80
+    ],
+    "genres": [
+      2,
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "",
+      "email": "nobleratgames@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5586140",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586140/792b3bbd556cd9b460e4d234fb74281882577a6e/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5588040": {
+    "type": "game",
+    "name": "Totally Normal Pharmacy Simulator",
+    "steam_appid": 5588040,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "A narrative-driven simulation game about being forced to run a pharmacy that has your family hostage. Manage inventory, read doctor's handwriting, and serve all sorts of crazy customers \u2013 all while repairing the broken relationship with your family and trying to save them.",
+    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588040/d14cd13286f3b36b89dbda82d0c25522b53be6cb/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588040/4a9e949bf7781090bec8dfd56455a5b487467f8e/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588040/4a9e949bf7781090bec8dfd56455a5b487467f8e/capsule_184x69.jpg",
+    "website": "https://konkancoaststudios.com/",
+    "developers": [
+      "Konkan Coast Studios"
+    ],
+    "publishers": [
+      "Konkan Coast Studios"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      18,
+      57,
+      58,
+      62,
+      64,
+      67,
+      68,
+      69,
+      74,
+      80
+    ],
+    "genres": [
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Q2 2027"
+    },
+    "support_info": {
+      "url": "",
+      "email": "social@konkancoaststudios.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5588040",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588040/bb616b5ec8ef1609ae519ad5e5e2e3dd8626cc69/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [
+        2,
+        5
+      ],
+      "notes": "This game contains strong language, violence, drug use and gore. The exact mature content depicted may depend on the choices you make within the game. "
+    }
+  },
+  "5588670": {
+    "type": "game",
+    "name": "Devour All: From Grub to Sky Dragon",
+    "steam_appid": 5588670,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "In this survivors-style incremental game of Chinese myth and cultivation, eat your way from a Scruffy Chick to a Phoenix or a tiny grub to a Sky Dragon, collecting relics and devouring every creature in sight! Pass the Sky Trials, ascend to immortality and reign over all as a beast of legend!",
+    "supported_languages": "English, German, Spanish - Spain, Russian, Japanese, Simplified Chinese, Traditional Chinese, Portuguese - Brazil, Korean",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588670/7f0af868ddfbd6761aaf420a17e1f0ec41b98da4/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588670/0db1ee0fa2c8bd9f6b86b932cd68b9d04753d1e2/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588670/0db1ee0fa2c8bd9f6b86b932cd68b9d04753d1e2/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "\u4e07\u53e4\u767d\u591c\u5de5\u4f5c\u5ba4"
+    ],
+    "publishers": [
+      "\u4e07\u53e4\u767d\u591c\u5de5\u4f5c\u5ba4"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      15,
+      18,
+      22,
+      23,
+      25,
+      62,
+      67,
+      68,
+      74
+    ],
+    "genres": [
+      1,
+      23
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "January 2027"
+    },
+    "support_info": {
+      "url": "",
+      "email": "2072615790@qq.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5588670",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588670/d110a962bef31b32f083b2ebdbf3b1d011e0c013/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
