@@ -118,12 +118,12 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Welcome to the largest roguelike deckbuilder ever made. Ride four outlaws down the world's great roads, from Monument Valley to the Tokaido, the Scottish Highlands and the pyramids of Giza, and fight every car, truck and creature that wants you off the road, one card at a time.",
+    "short_description": "Welcome to the largest roguelike deckbuilder ever made. Twenty riders take on the world's great roads, from a biker with a spiked flail to a dragon, a UFO and a pirate ship on iron wheels, each with a deck and a way to play all their own. Plus a whole arcade of eight full games inside.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish, Ukrainian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379690/aac67e316bbaab0a6b8c0096eb2fe68579ec3aa3/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379690/821e37cbf3bd2591465b3ba874b23fe4e362e9f2/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5379690/821e37cbf3bd2591465b3ba874b23fe4e362e9f2/capsule_184x69.jpg",
-    "website": null,
+    "website": "https://slaythetire.savepoint.live",
     "developers": [
       "Save Point LLC"
     ],
@@ -1361,8 +1361,8 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Biathlon Manager is a management sim that puts you in charge of a national biathlon team. Take the helm and lead your team to glory: coach your leaders, nurture young talent, manage your staff and sponsors \u2014 and above all, follow the success of the athletes in your care.",
-    "supported_languages": "English, French, Italian, German, Norwegian, Russian, Finnish, Swedish, Spanish - Spain, Polish, Czech",
+    "short_description": "Lead a biathlon team across 51 countries and 5 career levels, or challenge friends in online multiplayer and Fantasy mode. Plan training, camps, base, equipment and staff, direct live 3D &amp; 2D races by radio, enjoy retro TV broadcasts, and share databases on Steam Workshop.",
+    "supported_languages": "English, French, Italian, German, Norwegian, Russian, Finnish, Swedish, Spanish - Spain, Polish, Czech, Slovak",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380210/0788b77d8964cc289813e8c0c281e2888f62f7cb/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380210/b708e93e02d13f49b6321c89b092e47130a91562/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380210/b708e93e02d13f49b6321c89b092e47130a91562/capsule_184x69.jpg",
@@ -1392,12 +1392,16 @@
       "linux": true
     },
     "categories": [
+      1,
       2,
       17,
       22,
       23,
+      27,
       28,
       30,
+      36,
+      49,
       55,
       56,
       57,
@@ -1411,7 +1415,8 @@
     "genres": [
       2,
       18,
-      28
+      28,
+      29
     ],
     "achievements": {
       "total": 33
@@ -1968,7 +1973,7 @@
     "steam_appid": 5381810,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A solo indoor cycling game for Bluetooth FTMS smart trainers on Windows and Mac. Ride an endless road through six landscapes, run ERG workouts and ZWO files, or explore without equipment. Offline, one-time purchase, no extra account or subscription.",
+    "short_description": "A solo indoor cycling game for your Bluetooth smart trainer. Ride an endless road through six landscapes, follow ERG workouts and ZWO files, or explore without equipment. Offline, with no additional account or subscription.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Danish, Dutch, Portuguese - Brazil, Swedish, Japanese, Korean",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381810/8dd7b412bc29242dd44f017ae44cc319c8f5f562/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381810/04c9acff7655a814306dc362cfd6cf675ba4fcd6/capsule_231x87.jpg",
@@ -4095,7 +4100,7 @@
     "steam_appid": 5380250,
     "required_age": 0,
     "is_free": false,
-    "short_description": "An absurd game that stitches together 3D neon roguelite, milk frog memes and live streams. Loot weapons, raise cards, go live, decorate your home, and survive amid viruses, bullet comments and gift showers.",
+    "short_description": "You only wanted to make a small game. Then an un-deletable frog called you mom. Fight viruses, livestream, collect cards, decorate your home and postpone the delete button.",
     "supported_languages": "Simplified Chinese, English, French, German, Spanish - Spain, Russian, Japanese, Traditional Chinese, Portuguese - Portugal, Korean",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380250/ff8ac85c08291c663bdd54b5565b1b8bbcb29540/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380250/c73a1894550716e76b1113b8fed55f5e84ca2692/capsule_231x87.jpg",
@@ -4107,7 +4112,19 @@
     "publishers": [
       "86\u5c81\u6309\u65f6\u5403\u996d"
     ],
-    "package_groups": [],
+    "packages": [
+      1858116
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Milk Frog, Love Me Again",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4115,6 +4132,8 @@
     },
     "categories": [
       2,
+      15,
+      23,
       62,
       74,
       79,
@@ -4124,8 +4143,8 @@
       4
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Q4 2026"
+      "coming_soon": false,
+      "date": "24 Dec, 2026"
     },
     "support_info": {
       "url": "",
