@@ -312,6 +312,12 @@
     "steam_appid": 5707090,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5707170,
+      5707190,
+      5707210,
+      5707230
+    ],
     "short_description": "Classic Okey and 101 Okey in one game. Backgammon, Chess, 3D Billiards, FreeCell, Solitaire, Batak, Ludo and Checkers are available as DLC. Play against bots or host online tables with your Steam friends. No ads, no subscriptions.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Russian, Turkish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/88558bce23a0b4d24574365cd7b9386bc8a57c83/header.jpg",
@@ -330,7 +336,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1964846
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Techmak Classic Games",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -353,8 +371,11 @@
       4,
       23
     ],
+    "achievements": {
+      "total": 12
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "24 Dec, 2026"
     },
     "support_info": {
@@ -922,7 +943,7 @@
     "steam_appid": 5707390,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A cozy farming game where a tiny farm grows into a whole town. Hire helpers who plant, harvest and haul for you, then cook, fish and raise animals while the village across the river grows with every crop you send.",
+    "short_description": "A cozy idle farming game. You start with a patch of grass and one helper. Hire people to plant, harvest and carry. Cook for your neighbors, look after animals, and watch the village across the river slowly grow into a town.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707390/d00bd5e1fe6e89667f6b7362040dc32fae614ad2/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707390/18ddad2168fd77552403ec277146ae253b1ea2e3/capsule_231x87.jpg",
@@ -1176,11 +1197,11 @@
     "steam_appid": 5708800,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Hunt monsters solo or with up to three friends in this isometric action RPG. Learn each creature\u2019s tells, carve what you bring down, and take your haul back to the village. A handful of claws could be your next greatsword.",
+    "short_description": "After the Wind is a co-op action RPG for 1\u20134 players. Hunt monsters, craft weapons and armor from their parts, and customize your build with rare cards, talismans and relics. Explore new regions and descend into the dungeon beneath the village to find out what\u2019s corrupting the world.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/6b3e15758276d2d6e8cf4711198b9cc70896d2f8/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/dc810a23a15b3bddc9df5913f5aeca2cb6aec95f/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/dc810a23a15b3bddc9df5913f5aeca2cb6aec95f/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/34aa7b4e477bd0da42a1ffad17e033d95242b7b4/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/2f6d056a8fa4efd6499d8653c9baba629ad974fb/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/2f6d056a8fa4efd6499d8653c9baba629ad974fb/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "Walt Wild Games"
@@ -1219,7 +1240,7 @@
       "email": "contact@waltwildgames.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5708800",
-    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5708800",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708800/58555d73ddf79c35608a49e9a36bd5fcc109b9e3/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
@@ -3506,6 +3527,330 @@
     "content_descriptors": {
       "ids": [],
       "notes": null
+    }
+  },
+  "5707170": {
+    "type": "dlc",
+    "name": "Techmak Classic Games - Billiards",
+    "steam_appid": 5707170,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "3D 8-ball pool with realistic physics. Aim with the mouse, set your power and spin. Play against bots or online opponents through Steam.",
+    "fullgame": {
+      "appid": "5707090",
+      "name": "Techmak Classic Games"
+    },
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Russian, Turkish",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707170/440f756d9eff2d8cc647f70a74cd777801e467f5/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707170/980788f37b501113b15d16ed0608910c1e6f8bee/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707170/980788f37b501113b15d16ed0608910c1e6f8bee/capsule_184x69.jpg",
+    "website": "https://techmakstudio.com",
+    "developers": [
+      "Techmak Studio"
+    ],
+    "publishers": [
+      "Techmak Studio"
+    ],
+    "packages": [
+      1964870
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Techmak Classic Games - Billiards",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      36,
+      49,
+      62
+    ],
+    "genres": [
+      2,
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "24 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://techmakstudio.com",
+      "email": "steam@techmakstudio.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707170",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707170",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5707190": {
+    "type": "dlc",
+    "name": "Techmak Classic Games - FreeCell & Solitaire",
+    "steam_appid": 5707190,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Two classic patience games in one: FreeCell and Klondike Solitaire. Relaxing single-player play with levels, themes and card decks.",
+    "fullgame": {
+      "appid": "5707090",
+      "name": "Techmak Classic Games"
+    },
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Russian, Turkish",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707190/3dcc688a2d18a94a3b49593b470adb3761940597/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707190/229d79c6e49db9d591d1230c805f27f9c4592d75/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707190/229d79c6e49db9d591d1230c805f27f9c4592d75/capsule_184x69.jpg",
+    "website": "https://techmakstudio.com",
+    "developers": [
+      "Techmak Studio"
+    ],
+    "publishers": [
+      "Techmak Studio"
+    ],
+    "packages": [
+      1964876
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Techmak Classic Games - FreeCell & Solitaire",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      21,
+      62
+    ],
+    "genres": [
+      2,
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "24 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://techmakstudio.com",
+      "email": "steam@techmakstudio.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707190",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707190",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5707210": {
+    "type": "dlc",
+    "name": "Techmak Classic Games - Chess",
+    "steam_appid": 5707210,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Chess on 2D and 3D boards. Play a bot with 6 difficulty levels, solve mate puzzles or face online opponents in timed matches through Steam.",
+    "fullgame": {
+      "appid": "5707090",
+      "name": "Techmak Classic Games"
+    },
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Russian, Turkish",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707210/8164f28e27f889d4e37661dd7258241d96b3d198/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707210/0b8a3ea9fe97fca53a7a5ad638b84713695f69d4/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707210/0b8a3ea9fe97fca53a7a5ad638b84713695f69d4/capsule_184x69.jpg",
+    "website": "https://techmakstudio.com",
+    "developers": [
+      "Techmak Studio"
+    ],
+    "publishers": [
+      "Techmak Studio"
+    ],
+    "packages": [
+      1964882
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Techmak Classic Games - Chess",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      36,
+      49,
+      62
+    ],
+    "genres": [
+      2,
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "24 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://techmakstudio.com",
+      "email": "steam@techmakstudio.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707210",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707210",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5707230": {
+    "type": "dlc",
+    "name": "Techmak Classic Games - Board & Card Legends",
+    "steam_appid": 5707230,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Four legendary games in one pack: Backgammon, Batak, Ludo and Checkers. Play them all against bots, and find online opponents for Backgammon through Steam.",
+    "fullgame": {
+      "appid": "5707090",
+      "name": "Techmak Classic Games"
+    },
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Russian, Turkish",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707230/1ff0164f37835b160fd7dab5a1dd7f6c8c87183d/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707230/bfb55a32354a105c872923fcac03654548fb8c11/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707230/bfb55a32354a105c872923fcac03654548fb8c11/capsule_184x69.jpg",
+    "website": "https://techmakstudio.com",
+    "developers": [
+      "Techmak Studio"
+    ],
+    "publishers": [
+      "Techmak Studio"
+    ],
+    "packages": [
+      1964888
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Techmak Classic Games - Board & Card Legends",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      36,
+      49,
+      62
+    ],
+    "genres": [
+      2,
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "24 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://techmakstudio.com",
+      "email": "steam@techmakstudio.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707230",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707230",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5707870": {
+    "type": "game",
+    "name": "Ray Kessler - Nightshift",
+    "steam_appid": 5707870,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Five cases. One night. Play Detective Ray Kessler, homicide, working a rainy Los Angeles night shift in a hand-lit 3D noir point-and-click. Read the scene, press witnesses, pin your clues to the murder board, and decide what happens when the sun comes up.",
+    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707870/ab9beda01f1285e21f3ccc732b11eee6a91e6110/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707870/e45a704877405dc517b306a779b5cf938bde6258/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707870/e45a704877405dc517b306a779b5cf938bde6258/capsule_184x69.jpg",
+    "website": "https://denarygames.com/nightshift",
+    "developers": [
+      "Denary Games"
+    ],
+    "publishers": [
+      "Denary Games"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      13,
+      62,
+      68,
+      74,
+      76,
+      79,
+      80
+    ],
+    "genres": [
+      23,
+      25
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "14 Jan, 2027"
+    },
+    "support_info": {
+      "url": "https://denarygames.com",
+      "email": ""
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5707870",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707870/3f7c5d88b31b3857755a13921ff3dff5113d272d/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [
+        5
+      ],
+      "notes": "Game is a murder mystery. Dead bodies are visible/implied, but there is no blood or gore visible."
     }
   }
 }
