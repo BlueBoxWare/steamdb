@@ -2711,11 +2711,11 @@
     "steam_appid": 5666220,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A single-player, isometric extraction shooter in a burned-out solar system. Follow the dead signals of colonies that stopped answering, fight what still walks there and take what they left. Every trip costs fuel, and whatever you carry is lost if you don't make it back to the ship.",
+    "short_description": "A single-player, isometric PvE extraction shooter in a solar system gone silent. Fly out to colonies that stopped answering, fight the dead and the raiders there, and get out with what you find. Die, and your gear stays on your body. You get one try to take it back.",
     "supported_languages": "English<strong>*</strong>, French, German, Spanish - Spain, Portuguese - Brazil, Simplified Chinese, Japanese, Korean, Russian<br><strong>*</strong>languages with full audio support",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/4e6d47a83b93f51d6961f7fb2a5636c2b2be0fec/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/407b2f9ba0e051cd99fa6216d5468e2ea2506191/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/407b2f9ba0e051cd99fa6216d5468e2ea2506191/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/831409fc8b037540a5be80e74de19490b6515f9d/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/6bbd44be608731d798a3e09de34509a8e9612cdd/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666220/6bbd44be608731d798a3e09de34509a8e9612cdd/capsule_184x69.jpg",
     "website": "https://deadcarriergame.com",
     "developers": [
       "ThemePunch OHG"
@@ -2899,7 +2899,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "SpinSlash is a fantasy roguelike deckbuilder you play on a slot machine. Fill your deck with swords, bows, Gilgamesh and Excalibur. Spin five reels, hold the ones you like and reroll the rest before you strike. Fight your way down 12 floors to the Archdemon, then decide how much deeper to go.",
-    "supported_languages": "English, Korean",
+    "supported_languages": "English, Korean, French, Italian, German, Spanish - Spain, Czech, Japanese, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese, Turkish, Ukrainian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665550/b51c31c191ad8995d5356dbe20b35dc66cb5cbcf/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665550/9b54588f17bb223e29ebaeb939873276915c7977/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665550/9b54588f17bb223e29ebaeb939873276915c7977/capsule_184x69.jpg",
@@ -3622,7 +3622,7 @@
     "is_free": false,
     "controller_support": "full",
     "short_description": "A chaotic party game for 1\u20134 players, online or local. Compete in 32 quick minigames at a giant monster's birthday table\u2026 and whoever loses gets fished out with a rod and eaten. Happy birthday to him. Not so happy for you.",
-    "supported_languages": "English, Portuguese - Brazil",
+    "supported_languages": "English, Portuguese - Brazil, Simplified Chinese, Spanish - Latin America, Russian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665920/8c2d49fcbf8b6228c77eac9cf125d387d6dae975/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665920/e31bf2c8cd847fc1f9a28869d0972875e24fb884/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665920/e31bf2c8cd847fc1f9a28869d0972875e24fb884/capsule_184x69.jpg",
@@ -4945,7 +4945,7 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "A cozy farm that grows into a well-oiled machine. Start with a few rows of wheat and a roadside stand, then build up to a packed restaurant where machines and staff grow, cook, and serve every dish. Expand and fine-tune your farm, or take a break to decorate, catch critters, or explore the mine.",
+    "short_description": "A cozy farming and automation game that starts with an open field and a big idea. Open a packed restaurant, ship goods by the truckload, or do both, with tractors, drones, and robots moving to your design. Keep building bigger, or relax and decorate, catch critters, and fish the beach.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664970/f1ddcbc966ab434c09441ea7a7c4fe59c8c9b256/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664970/c4e8cf0f4af2d1f8975ae61aad30ad778dd3b259/capsule_231x87.jpg",
@@ -5654,7 +5654,19 @@
     "publishers": [
       "TENZO"
     ],
-    "package_groups": [],
+    "packages": [
+      1951650
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy High School Baseball Manager",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -5668,9 +5680,12 @@
       18,
       28
     ],
+    "achievements": {
+      "total": 40
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "27 Dec, 2026"
     },
     "support_info": {
       "url": "https://tepcii.github.io/hs-baseball-manager-support/",
@@ -5797,7 +5812,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "Change your voice live in Discord, games and calls. 57 voices, a soundboard and sound library, instant replay, a looper and tools for streamers. Buy it once: no subscription, no account, and your voice never leaves your PC.",
-    "supported_languages": "English",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Norwegian, Polish, Portuguese - Brazil, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664040/eb8eca2786bffb10d3d5d02e6cbd6d0cb9e848c1/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664040/43c24041c363e771ab8da527f93625b4b127d5a4/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664040/43c24041c363e771ab8da527f93625b4b127d5a4/capsule_184x69.jpg",
@@ -5808,7 +5823,19 @@
     "publishers": [
       "Boris Bostandzhiev"
     ],
-    "package_groups": [],
+    "packages": [
+      1951172
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy VoiceDrift",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -5822,9 +5849,12 @@
       52,
       57
     ],
+    "achievements": {
+      "total": 26
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "28 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -6114,7 +6144,11 @@
       "linux": false
     },
     "categories": [
+      1,
       2,
+      9,
+      22,
+      38,
       62
     ],
     "genres": [

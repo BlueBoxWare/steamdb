@@ -2087,6 +2087,9 @@
     "steam_appid": 5142610,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      5277130
+    ],
     "short_description": "A fast-paced, hand-drawn 2D action roguelite set on the pages of a notebook. Fight through increasingly dangerous stages, choose and combine abilities to shape your build, master fast-paced movement and combat, and take on powerful bosses in every run.",
     "supported_languages": "English, Japanese, Simplified Chinese, Traditional Chinese, Korean",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142610/8991f72c641ca37e6848c026fff758abbd72577f/header.jpg",
@@ -2098,6 +2101,12 @@
     ],
     "publishers": [
       "TruePushed"
+    ],
+    "demos": [
+      {
+        "appid": 5277130,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -7671,7 +7680,19 @@
     "publishers": [
       "holmex"
     ],
-    "package_groups": [],
+    "packages": [
+      1781224
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Chemistry Lab",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -7686,9 +7707,12 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 10
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "13 Dec, 2026"
+      "coming_soon": false,
+      "date": "27 Dec, 2026"
     },
     "support_info": {
       "url": "",
