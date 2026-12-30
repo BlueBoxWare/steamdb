@@ -883,7 +883,7 @@
     "steam_appid": 5667000,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A roguelite where you dig through a world made of felt. Fight what lives in the wool and get as deep as you can before your candle burns out. Bring your gold home, build a stronger dwarf and start again deeper down.",
+    "short_description": "A 3D action roguelite about digging down through a world sewn from felt. Dig for gold, search the caves for gear and runes, and fight what lives there before your candle burns out. Spend the gold on a longer candle and a better pick, then go deeper on the next run.",
     "supported_languages": "English, French, German, Portuguese - Brazil",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667000/09c5f6254d9338c9fb76181671fb614fa4ca6bbf/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667000/53eff9d1afa0848681614ecce7452627a91b48f6/capsule_231x87.jpg",
@@ -1676,8 +1676,9 @@
     "steam_appid": 5668670,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "Run a succubus's dungeon kitchen in this first-person cooking game. Every toss in your blinking wok could improve a dish or burn it. Feed monsters and spend their gold on relics and supplies. Ring the bell with too little on the table and your guests will take a swing at you.",
-    "supported_languages": "English, Simplified Chinese, German, Spanish - Spain, Russian, Japanese, Portuguese - Portugal, Vietnamese, Korean",
+    "supported_languages": "English, Simplified Chinese, German, Spanish - Spain, Russian, Japanese, Portuguese - Portugal, Vietnamese, Korean, Traditional Chinese, Portuguese - Brazil",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668670/861dcfcb8a512d47776055985c003900bb58781d/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668670/cb3a1a043a3bf5b732601e6e0df1a8d0790adf9d/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668670/cb3a1a043a3bf5b732601e6e0df1a8d0790adf9d/capsule_184x69.jpg",
@@ -1702,6 +1703,13 @@
     },
     "categories": [
       2,
+      15,
+      22,
+      28,
+      55,
+      56,
+      57,
+      58,
       62
     ],
     "genres": [
@@ -4175,7 +4183,7 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Reflektor is an active incremental game with one rule: you can't shoot. Spin your shield around your core, throw every shot back and grow a single rebound into a storm of fan shots and chain lightning in the upgrade tree. Three guardians, an ending, then Endless mode with online leaderboards.",
+    "short_description": "Reflektor is an active incremental game with one rule: you can't shoot. Spin your shield around your core, throw every shot back and grow a single rebound into a storm of fan shots and chain lightning in the upgrade tree. Four guardians, an ending, then Endless mode with online leaderboards.",
     "supported_languages": "English, German",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667610/373e68d8a2d02261d2057ce2eb1fc7e3944ce6c9/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667610/a8ebf5abf02a19828f3a5e65fb5af4c2f5be56cc/capsule_231x87.jpg",
@@ -4186,6 +4194,12 @@
     ],
     "publishers": [
       "Halbgar Games"
+    ],
+    "demos": [
+      {
+        "appid": 5858060,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
@@ -4897,11 +4911,11 @@
     "steam_appid": 5669640,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A dark-comedy life sim about getting rich before the world ends. Trade made-up markets from your parents' basement, pay the family's bills, work night shifts and fight your landlord with cash as your health bar. Play every job, fight and outing in classic pixel art, third person or first person.",
+    "short_description": "The landlord took your $1,500 of birthday money. A seat on the last rocket to Mars costs $15 million. Work night shifts, trade fictional markets, pay the family\u2019s bills and fight your landlord with your cash as your health bar. A dark-comedy life sim in pixel art or 3D.",
     "supported_languages": "English",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/ceac3d64f860766de17820749d803bf155ce72fe/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/41d80287c3e5fbc3e053b54b1150296b9d88c98c/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/41d80287c3e5fbc3e053b54b1150296b9d88c98c/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/9b4083bc3a9cf3741ef8588c6144b4d375706690/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/8753795caf34df56f60c7603e07577280aa9c065/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/8753795caf34df56f60c7603e07577280aa9c065/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "JpJam"
@@ -4909,7 +4923,19 @@
     "publishers": [
       "JpJam"
     ],
-    "package_groups": [],
+    "packages": [
+      1952997
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Basement to Mars",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -4925,7 +4951,6 @@
       66,
       67,
       68,
-      74,
       78,
       79
     ],
@@ -4934,16 +4959,19 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 34
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "29 Dec, 2026"
     },
     "support_info": {
       "url": "",
       "email": "base2mars@gmail.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5669640",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/383525bdb3b702dd0368e6b808954c782d1f07e3/page_bg_raw.jpg",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/6ea43d2d12f39d165d37ab012f25058575adb1f5/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [
         5
@@ -6418,6 +6446,12 @@
     "publishers": [
       "Zbigniew Lipka"
     ],
+    "demos": [
+      {
+        "appid": 5928960,
+        "description": ""
+      }
+    ],
     "package_groups": [],
     "platforms": {
       "windows": true,
@@ -6637,7 +6671,19 @@
     "publishers": [
       "i-Prove Works"
     ],
-    "package_groups": [],
+    "packages": [
+      1952502
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy WhiskerRoam: Desktop Cat",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -6652,8 +6698,8 @@
       57
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "30 Dec, 2026"
     },
     "support_info": {
       "url": "http://www.i-prove.com/index.html",
@@ -7235,6 +7281,81 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5668790",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5668790",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5667120": {
+    "type": "dlc",
+    "name": "Toast Cat: Puffy Swordsman\t",
+    "steam_appid": 5667120,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Toast Cat pulls his bamboo hat down and stops looking much like a cat. Hat, grey swordsman's robe, eye patch, short blade, an eagle on his shoulder, a reed marsh: six pieces, armed from ear to tail tip. Wallpaper and to-do list follow the same theme - the whole set in one pack.",
+    "fullgame": {
+      "appid": "5119860",
+      "name": "Toast Cat: Scratch & Win"
+    },
+    "supported_languages": "English, French, German, Spanish - Spain, Russian, Japanese, Polish, Simplified Chinese, Traditional Chinese, Portuguese - Brazil, Korean",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667120/c9f6fc6933c62d7bb97e61737e11deec860eb89b/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667120/e54b80b1f423cabcbf889533ec02309953f9bbb1/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667120/e54b80b1f423cabcbf889533ec02309953f9bbb1/capsule_184x69.jpg",
+    "website": "https://cat.toast.us.ci/",
+    "developers": [
+      "ToastCat Games"
+    ],
+    "publishers": [
+      "ToastCat Games"
+    ],
+    "packages": [
+      1952183
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Toast Cat: Puffy Swordsman\t",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      21,
+      22,
+      23,
+      62,
+      64,
+      65,
+      67,
+      72,
+      74,
+      76,
+      79,
+      80
+    ],
+    "genres": [
+      4,
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "29 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://space.bilibili.com/9182524",
+      "email": "smdytdw@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5667120",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667120/61399fdb17a7a30d10cfca80dff7a1aebfcb4ae7/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null

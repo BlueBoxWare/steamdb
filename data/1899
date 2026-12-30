@@ -141,11 +141,11 @@
     "steam_appid": 5698530,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Grow stars in a quiet strip along your screen edge while you work. Watch them go supernova, forge the Periodic Table, discover 80+ celestial objects, and feed a black hole to spark new universes - with a built-in focus timer.",
+    "short_description": "Grow living stars in a strip along your screen edge while you work. Each one burns, goes supernova and leaves the ashes for the next. Fill your Star Atlas, then feed a black hole to start a new universe.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Bulgarian, Czech, Hungarian, Indonesian, Japanese, Korean, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/3ad334011b3189d83fddbae93299944091923275/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/9b56087ae5c6b696102cbdeb142ea2e58d354112/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/9b56087ae5c6b696102cbdeb142ea2e58d354112/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/22b58229a0099914a8115781eb1f60a57970a3aa/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/3db7d4b6942af82cbde96e21a4d74fdaca93bd64/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/3db7d4b6942af82cbde96e21a4d74fdaca93bd64/capsule_184x69.jpg",
     "website": "https://tayn.games/",
     "developers": [
       "TAYN Games"
@@ -184,7 +184,7 @@
       "email": "contact@tayn.games"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5698530",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/aeb766720e1c7e4050158edf6a81be33509c40e8/page_bg_raw.jpg",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/ad30976243c139c043943c2ad97de0b0e15b0c9b/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [],
       "notes": null
@@ -196,7 +196,7 @@
     "steam_appid": 5697800,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Swap between 4 animal heroes\u2014Fox, Turtle, Bear, and Cat\u2014in a handcrafted 2D action-platformer for 1\u20134 players! Conquer 6 vibrant worlds, defeat 6 multi-phase bosses, uncover hidden passages, and play with friends via Local Co-Op &amp; Steam Remote Play Together.",
+    "short_description": "Slide through a tunnel as Turtle, climb a wall as Cat or glide across a gap as Bear. Switch between four heroes in this 2D platformer, uncover secrets across six islands and take on six bosses solo or in local co-op for up to four players.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Simplified Chinese, Danish, Indonesian, Dutch, Finnish, Japanese, Korean, Polish, Portuguese - Portugal, Russian, Turkish, Greek, Czech, Filipino, Slovak",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697800/a6f3e1d3e250060b1d473c8f175ae80d6d281fb1/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697800/fecdc9d347af435a67f59d65554b80a082fefca7/capsule_231x87.jpg",
@@ -241,10 +241,10 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "December 2026"
+      "date": "Coming soon"
     },
     "support_info": {
-      "url": "https://www.kanunigames.com/",
+      "url": "https://www.kanunigames.com/en/studio#contact",
       "email": "support@kanunigames.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5697800",
@@ -2771,6 +2771,9 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
+    "dlc": [
+      5937980
+    ],
     "short_description": "Play 16 casino games and themed slots in a synthwave roguelite. Enjoy classic Normal play, grow a persistent Empire with relics discovered in Ultra, or tackle Ultra\u2019s rooms, bosses and strategic builds. Chase higher stakes, achievements and the shared Megavault.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698260/ed3a91743c61caf3ee5e9eb67fb0d16a262b6e79/header.jpg",
@@ -2783,7 +2786,19 @@
     "publishers": [
       "Aaron Lehnen"
     ],
-    "package_groups": [],
+    "packages": [
+      1962142
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy NeonWave Casino",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -2814,9 +2829,12 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 100
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "29 Dec, 2026"
     },
     "support_info": {
       "url": "https://aaronlehnenmedia.com/neoncasino",

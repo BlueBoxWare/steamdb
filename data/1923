@@ -608,7 +608,7 @@
     "steam_appid": 5770810,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A DLC to support the development of Desktop Forge. As a thank-you, it raises your hiring limit, warehouse capacity, and recruitment candidates. No sword gets stronger, and everything stays playable without it.",
+    "short_description": "A DLC to support the development of Desktop Forge. As a thank-you, it raises your hiring limit, warehouse capacity, and recruitment candidates. No sword gets stronger, and you can play exactly the same content without it.",
     "fullgame": {
       "appid": "5016990",
       "name": "Desktop Forge"
@@ -673,7 +673,7 @@
     "steam_appid": 5770890,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A DLC that gives your workshop more room in free-to-play Desktop Forge. It raises your hiring limit and warehouse capacity. No sword gets stronger, and everything stays playable without it.",
+    "short_description": "A DLC that gives your workshop more room in free-to-play Desktop Forge. It raises your hiring limit and warehouse capacity, and some rare items that drop after you buy it can go on the Steam Market. No sword gets stronger, and you can play exactly the same content without it.",
     "fullgame": {
       "appid": "5016990",
       "name": "Desktop Forge"
@@ -1982,8 +1982,8 @@
     "steam_appid": 5770700,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A dungeon-crawling auto-battler roguelike. Your hero runs and fights automatically. The rest is your call: which door to open, which monster to fight, what goes in your gear slots. Each stage ends with a Shade: the build of another player who came before you. Beat it, and this time, you become one.",
-    "supported_languages": "English, French, German, Spanish - Spain, Russian, Spanish - Latin America, Japanese, Simplified Chinese, Portuguese - Brazil, Korean",
+    "short_description": "Shadebound is a dungeon-crawling roguelike auto-battler. Choose your doors, pick your fights, and fit your loot into twelve slots while your hero handles the fighting. At the end of each stage you face a Shade, which is another player\u2019s build. Beat it and yours becomes a Shade too.",
+    "supported_languages": "English, French, German, Spanish - Spain, Russian, Spanish - Latin America, Japanese, Simplified Chinese, Portuguese - Brazil, Korean, Traditional Chinese, Turkish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770700/41e00b22c1943225f89e029d2ea5b8e85eca2c83/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770700/346c8168159f56c9720baadcbce3a69fb6bde697/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770700/346c8168159f56c9720baadcbce3a69fb6bde697/capsule_184x69.jpg",
@@ -2041,10 +2041,10 @@
     "is_free": false,
     "controller_support": "full",
     "short_description": "Grandpa left you his waterpark, one enormous pool, and a spoon. Drain it! Scoop, pump and blast the water out in this first-person incremental game, sell every litre, upgrade your tools, dive for lost treasure, and find out what is waiting at the bottom.",
-    "supported_languages": "English, French, German, Arabic, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/6e44bc314e201e25f98efbc96c86002af23f61f7/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/ae889058f3f9a5ff46d51ac54afb0d50d713615f/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/ae889058f3f9a5ff46d51ac54afb0d50d713615f/capsule_184x69.jpg",
+    "supported_languages": "English, French, German, Arabic, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Japanese, Korean, Polish, Traditional Chinese, Turkish, Ukrainian, Hindi",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/2cdabbb2b2d383abd232df34525737adbd51d47b/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/96ff2e41878362eb10e12170f97156a93fbe72b3/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770790/96ff2e41878362eb10e12170f97156a93fbe72b3/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "Zayed Gaming"
@@ -2789,7 +2789,7 @@
       "date": "25 Dec, 2026"
     },
     "support_info": {
-      "url": "https://www.kanunigames.com",
+      "url": "https://www.kanunigames.com/en/studio#contact",
       "email": "support@kanunigames.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5771650",
@@ -3873,7 +3873,19 @@
     "publishers": [
       "RoboBot Studio"
     ],
-    "package_groups": [],
+    "packages": [
+      1984699
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy LifeSim: Life Simulator",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -3901,9 +3913,12 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 39
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "28 Dec, 2026"
+      "coming_soon": false,
+      "date": "29 Dec, 2026"
     },
     "support_info": {
       "url": "https://www.robobotstudio.com/",
@@ -4878,7 +4893,7 @@
     "required_age": 0,
     "is_free": true,
     "controller_support": "full",
-    "short_description": "Drift, trick and grind through bright comic stunt circuits. Slide for boost, spin off jumps, ride rails and loop upside down against packed fields of racers. Then draw your own tracks in Track Lab and race them with friends. Free to play.",
+    "short_description": "Drift, trick and grind through bright comic stunt circuits. Slide for boost, spin off jumps, ride rails and loop upside down against packed fields of racers. Then draw your own tracks in Track Lab and race them against AI or friends on LAN. Free to play.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770290/285a0097dac8b8895662f22409bb15ec2a5eb952/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770290/2b0e666cbf7e5d489d9dd8b323c3fecedab980f5/capsule_231x87.jpg",
@@ -4894,14 +4909,14 @@
     "platforms": {
       "windows": true,
       "mac": false,
-      "linux": false
+      "linux": true
     },
     "categories": [
       1,
       2,
       17,
       28,
-      36,
+      47,
       49,
       55,
       56,
@@ -6718,6 +6733,60 @@
     "content_descriptors": {
       "ids": [],
       "notes": null
+    }
+  },
+  "5769870": {
+    "type": "game",
+    "name": "Just How Many?",
+    "steam_appid": 5769870,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Survive the nine-to-five shift at a chicken factory, solo or in online co-op for up to four. Kick hens into the grinder, dig your friends out of the pile and make a run for the upstairs exit at five. Unless somebody signed you all up for overtime.",
+    "supported_languages": "English",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769870/1a2d0d85be0e07157e133b05a7a88a76d61a334c/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769870/2eadf291e40010133eabfaf393a999bc08ce48b8/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769870/2eadf291e40010133eabfaf393a999bc08ce48b8/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "Closing Bell Games"
+    ],
+    "publishers": [
+      "Closing Bell Games"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      9,
+      38,
+      48,
+      62
+    ],
+    "genres": [
+      1,
+      23
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "January 2027"
+    },
+    "support_info": {
+      "url": "",
+      "email": "outperformgame.help@outlook.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5769870",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5769870",
+    "content_descriptors": {
+      "ids": [
+        2,
+        5
+      ],
+      "notes": "Players can repeatedly kill stylized chickens with tools, guns, and industrial grinders. Blood and gore are off by default. Turning them on adds red blood spray, stains on workers and equipment, and small fragments."
     }
   }
 }

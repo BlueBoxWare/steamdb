@@ -1113,6 +1113,7 @@
     "steam_appid": 5766110,
     "required_age": 0,
     "is_free": true,
+    "controller_support": "full",
     "short_description": "ZONE X23 is a free-to-play FPS/TPS with built-in wallhack for everyone in PvP. Fight in unranked 1v1 Preview duels or survive zombie hordes in Ranked and Unranked modes for 1\u20134 players. Upgrade your weapons, unlock perks, and customize your operator.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Traditional Chinese, Korean, Japanese, Polish, Portuguese - Portugal, Romanian, Russian, Turkish",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766110/9de8d913a89d90edf834cc242aa09e868837543e/header.jpg",
@@ -1135,7 +1136,7 @@
       1,
       2,
       9,
-      18,
+      28,
       36,
       38,
       49,
@@ -1143,6 +1144,8 @@
       56,
       57,
       58,
+      59,
+      61,
       62
     ],
     "genres": [
@@ -2036,7 +2039,7 @@
     "steam_appid": 5768530,
     "required_age": 0,
     "is_free": false,
-    "short_description": "A real-time 3D adult visual novel. The girl upstairs everyone admired from a distance. A leak in her ceiling, one week in your room. Borrowed T-shirts, a power cut, a typhoon night \u2014 and the slow, terrifying distance between &quot;neighbors&quot; and something more. Fully voiced in 9 languages.",
+    "short_description": "A real-time 3D adult visual novel. Seven days with the girl upstairs. Reach out, and she reacts. Don\u2019t, and she still does. A leak brings her to your place: borrowed T-shirts, a blackout, a typhoon night, and the dizzying distance between \u201cneighbors\u201d and something more. Fully voiced in 9 languages.",
     "supported_languages": "English<strong>*</strong>, French<strong>*</strong>, Spanish - Spain<strong>*</strong>, Russian<strong>*</strong>, Japanese<strong>*</strong>, Simplified Chinese<strong>*</strong>, Traditional Chinese<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Spanish - Latin America<strong>*</strong>, Korean<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768530/832ee78c76b9cc8ab1e663d3bd758721e939192f/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768530/bd2e9327dc20802bc1486325cda7946a38bcfe57/capsule_231x87.jpg",
@@ -3046,6 +3049,7 @@
     "steam_appid": 5767420,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "In the city of Toronto, play as Viviette leading her homies in a battle with three rivalling criminal gangs. An RPG Maker game with an all-female cast of cute, and dangerous Chibis.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767420/6d95f1c1c470f5a53bd1ab7ca744e77c111bf680/header.jpg",
@@ -3058,7 +3062,19 @@
     "publishers": [
       "Screaming Eyes"
     ],
-    "package_groups": [],
+    "packages": [
+      1983455
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy DISCIPLES OF CANADA 2",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -3066,8 +3082,8 @@
     },
     "categories": [
       2,
-      18,
       22,
+      28,
       62,
       68,
       69,
@@ -3079,9 +3095,12 @@
       2,
       3
     ],
+    "achievements": {
+      "total": 21
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "December 2026"
+      "coming_soon": false,
+      "date": "29 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -3309,7 +3328,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "19 Jan, 2027"
+      "date": "25 Feb, 2027"
     },
     "support_info": {
       "url": "",
@@ -3407,6 +3426,9 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
+    "dlc": [
+      5926840
+    ],
     "short_description": "Knight Sky is a fantasy MMO-lite built around the party play of classic MMORPGs. Explore the continent of Rosaria entirely offline, with NPC mercenaries at your side, or gather your friends on a player-hosted server with room for up to 100 players.",
     "supported_languages": "English",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766570/5b8e8a912122ca466cab9102145f4bec0a0ddc0d/header.jpg",
@@ -3419,7 +3441,19 @@
     "publishers": [
       "HopefullyHeroic"
     ],
-    "package_groups": [],
+    "packages": [
+      1983195
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Knight Sky",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -3455,8 +3489,8 @@
       70
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "31 Dec, 2026"
+      "coming_soon": false,
+      "date": "29 Dec, 2026"
     },
     "support_info": {
       "url": "",
@@ -5476,6 +5510,12 @@
     ],
     "publishers": [
       "Agusia"
+    ],
+    "demos": [
+      {
+        "appid": 5767340,
+        "description": ""
+      }
     ],
     "package_groups": [],
     "platforms": {
