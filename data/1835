@@ -1223,7 +1223,7 @@
     "steam_appid": 5506880,
     "required_age": 0,
     "is_free": true,
-    "short_description": "Master momentum in a top-down spaceship shooter. Battle in seven arenas, race for your personal best, or descend into generated caves in a solo campaign. Choose your ship and pilot, use offensive and defensive skills, and decide when to return with your salvage.",
+    "short_description": "Drift past cover, swing your guns around and turn a chase into an ambush. Fly 18 missions solo or in private two-player co-op in this top-down space shooter. Take one of 10 ships into online dogfights, hunt a flagship or race from station to station.",
     "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506880/ddac435f61e8aa23ec5269b5c7f5fd0d59792bea/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506880/5dd1605718bd0f8afe1b3d9fe0f569c309352846/capsule_231x87.jpg",
@@ -5997,6 +5997,7 @@
     "steam_appid": 5505070,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "Spring is here\u2014and it's getting out of hand! Spring's power has grown giant daikon radishes and sent mushrooms and kedama on a rampage! Join Lily White as she sets out to put spring right. Uproot radishes, hurl them at enemies, and leap through Gensokyo in this Touhou Project fan-made 2D platformer!",
     "supported_languages": "English, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5505070/3fbd30602035213673ef67d244fade2b620ad70e/header.jpg",
@@ -6009,7 +6010,19 @@
     "publishers": [
       "46flare.net"
     ],
-    "package_groups": [],
+    "packages": [
+      1899061
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Spring Crisis 3",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -6019,6 +6032,7 @@
       2,
       22,
       23,
+      28,
       62,
       68,
       74,
@@ -6027,9 +6041,12 @@
     "genres": [
       1
     ],
+    "achievements": {
+      "total": 17
+    },
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "30 Dec, 2026"
     },
     "support_info": {
       "url": "https://46flare.net/",

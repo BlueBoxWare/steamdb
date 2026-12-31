@@ -3817,8 +3817,9 @@
     "steam_appid": 4542890,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Crane's Dream is a story-driven blend of isometric action and point-and-click adventure. Help a Russo-Japanese War soldier rebuild his sanity by day and survive hardcore battles against mythological monsters in his nightmares by night, all against the backdrop of a collapsing empire.",
-    "supported_languages": "English, Russian",
+    "controller_support": "full",
+    "short_description": "Crane's Dream is a story-driven blend of isometric action and a point-and-click side-scroller. Back from the Russo-Japanese War, help a soldier keep his sanity by day and survive punishing battles against mythological monsters in his nightmares as an empire collapses.",
+    "supported_languages": "English, Russian, French, Italian, German, Spanish - Spain, Traditional Chinese, Simplified Chinese, Korean, Polish, Portuguese - Brazil, Turkish, Ukrainian, Japanese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542890/ca4e71d4fdd31107c5dfdf3a3017d82ca5d3860c/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542890/e2f21d9637ec6620b717f862feb89d1e6d1d8bab/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542890/e2f21d9637ec6620b717f862feb89d1e6d1d8bab/capsule_184x69.jpg",
@@ -3837,6 +3838,11 @@
     },
     "categories": [
       2,
+      28,
+      55,
+      56,
+      57,
+      58,
       62,
       68,
       74,
@@ -3845,6 +3851,7 @@
     "genres": [
       1,
       3,
+      23,
       25
     ],
     "release_date": {
@@ -3853,7 +3860,7 @@
     },
     "support_info": {
       "url": "",
-      "email": "cringeflexgames@gmail.com"
+      "email": "kraw.gamedev.studio@gmail.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4542890",
     "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542890/59b16dd8396e2e165002f4bc881ed91a3e4f13ed/page_bg_raw.jpg",
@@ -6847,7 +6854,6 @@
     "categories": [
       2,
       13,
-      17,
       22,
       23,
       25,
@@ -9241,6 +9247,11 @@
     "steam_appid": 4543760,
     "required_age": 0,
     "is_free": false,
+    "dlc": [
+      4543770,
+      4543810,
+      5886670
+    ],
     "short_description": "A drama visual novel set in a college ambassador club, where a secret-friend gift pulls a quiet freshman into unexpected chaos. Get tangled up with three charming heroines and find love along the way, in a lighthearted romantic comedy with full Korean voice acting and high-quality event CGs.",
     "supported_languages": "Korean<strong>*</strong>, English, Japanese, Simplified Chinese<br><strong>*</strong>languages with full audio support",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4543760/28e4f799ed935c046bb99be5c817742cbd9639bf/header.jpg",
@@ -9259,7 +9270,19 @@
         "description": ""
       }
     ],
-    "package_groups": [],
+    "packages": [
+      1584450
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Who's My Manito?",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -9280,8 +9303,8 @@
       28
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Q4 2026"
+      "coming_soon": false,
+      "date": "30 Dec, 2026"
     },
     "support_info": {
       "url": "https://x.com/C1RRUS_Star",
@@ -10201,7 +10224,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "Q4 2027"
+      "date": "8 Mar, 2027"
     },
     "support_info": {
       "url": "https://fretlore.com",
@@ -10923,6 +10946,75 @@
     "content_descriptors": {
       "ids": [],
       "notes": null
+    }
+  },
+  "4543810": {
+    "type": "dlc",
+    "name": "Who's My Manito? - ArtBook",
+    "steam_appid": 4543810,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "The official digital artbook for the visual novel &quot;Who's My Manito?&quot; A collection of the illustrations that brought the game to life, gathered in one book. \u203b Note: This digital artbook is provided in Korean only.",
+    "fullgame": {
+      "appid": "4543760",
+      "name": "Who's My Manito?"
+    },
+    "supported_languages": "Korean",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4543810/37b03fd760db093751616ddc098870db917044ee/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4543810/3877bc5052a284d5d5844a14b6444485c63a4788/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4543810/3877bc5052a284d5d5844a14b6444485c63a4788/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "CirrusStar Games"
+    ],
+    "publishers": [
+      "CirrusStar Games"
+    ],
+    "packages": [
+      1584465
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Who's My Manito? - ArtBook",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      21,
+      62
+    ],
+    "genres": [
+      23,
+      28
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "30 Dec, 2026"
+    },
+    "support_info": {
+      "url": "https://x.com/C1RRUS_Star",
+      "email": "h0ur1y4rt1st@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4543810",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4543810",
+    "content_descriptors": {
+      "ids": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "notes": "This DLC is the digital artbook (general edition) of the visual novel \"Who's My Manito?\". It collects character illustrations and event CGs from the game, and some illustrations may include revealing outfits, partial nudity, or sexually suggestive situations.\n\nIt does not include adult-only illustrations that directly depict sexual acts, and there is no depiction of genitalia. All characters are adults aged 18 or older.\n\nThe adult-only designation is applied because the base game is designated as adult-only content."
     }
   }
 }

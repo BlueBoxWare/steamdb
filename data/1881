@@ -236,11 +236,11 @@
     "required_age": 0,
     "is_free": false,
     "controller_support": "full",
-    "short_description": "Grab a giant straw and drink the ocean, sip by sip. When you can't hold any more, run to the outhouse, let it all out and get back to drinking. Pick up upgrades and find out how much sea one thirsty person can handle in this silly first-person simulator.",
+    "short_description": "Grab a straw and drink the sea dry, alone or with up to 3 friends in online co-op. Every gulp lowers the water and uncovers shells, coins and gold on the seabed. Sell your finds, buy bigger straws and keep going until nothing is left but the bottom.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Danish, Finnish, Japanese, Korean, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Traditional Chinese, Turkish",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643410/970ced976a2b223bd87d2e62ad59a21accc518ce/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643410/475cc2bcb47ecbec4ea52fe8c37466c9e4967345/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643410/475cc2bcb47ecbec4ea52fe8c37466c9e4967345/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643410/a1cf43aeec77662cee801f96a3d629352f606eba/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643410/3958c5868a82da39c5bc9f3eef5ca3be813771fe/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643410/3958c5868a82da39c5bc9f3eef5ca3be813771fe/capsule_184x69.jpg",
     "website": null,
     "developers": [
       "ArcMoon"
@@ -1701,7 +1701,7 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643670/93cc410cdbb4ac50dcc475d1c02d8963010310bb/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643670/dd8c85dae18861e5b073444f5f74177e1e17e7e0/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643670/dd8c85dae18861e5b073444f5f74177e1e17e7e0/capsule_184x69.jpg",
-    "website": "https://www.youtube.com/channel/UCaeYwmTNNXtn4UUcCBvlGRA",
+    "website": "https://nyxelleforge.com/",
     "developers": [
       "Nyxelle"
     ],
@@ -1730,7 +1730,7 @@
       "date": "Coming soon"
     },
     "support_info": {
-      "url": "",
+      "url": "https://nyxelleforge.com/",
       "email": "evgenii.nikolskii.personal@gmail.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5643670",
@@ -2418,9 +2418,9 @@
       "name": "Zotenhold"
     },
     "supported_languages": "English",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/f42a2fe8d7cc101e98638d6c63a5146bd2642fcd/header.jpg",
-    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/1094bafc1933f9f9525997c31ae158a1eb352d48/capsule_231x87.jpg",
-    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/1094bafc1933f9f9525997c31ae158a1eb352d48/capsule_184x69.jpg",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/dd21c70095d838313bdf42c16aa91e2cfefc16d2/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/96837e456dfb971deadc5e5d52ee71e4683a9613/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/96837e456dfb971deadc5e5d52ee71e4683a9613/capsule_184x69.jpg",
     "website": "https://Clyxiusgames.com",
     "developers": [
       "Jakob \"Jake\" Seilkop"
@@ -2478,7 +2478,7 @@
       "email": "Jake@clyxiusgames.com"
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5644460",
-    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/7a2bd8d83b3067ef6567ebce72c9009cc4f1699d/page_bg_raw.jpg",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644460/243768e86cb0343c7094d5da4090dda97036c6e1/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [
         2,
@@ -5852,8 +5852,8 @@
     ],
     "platforms": {
       "windows": true,
-      "mac": false,
-      "linux": false
+      "mac": true,
+      "linux": true
     },
     "categories": [
       1,
@@ -6692,7 +6692,19 @@
     "publishers": [
       "Nox Fabrica"
     ],
-    "package_groups": [],
+    "packages": [
+      1944928
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Mechapede",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": true,
@@ -6708,8 +6720,11 @@
       2,
       23
     ],
+    "achievements": {
+      "total": 14
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "30 Dec, 2026"
     },
     "support_info": {
@@ -7237,7 +7252,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "31 Dec, 2026"
+      "date": "14 Jan, 2027"
     },
     "support_info": {
       "url": "",
@@ -7587,7 +7602,7 @@
     "required_age": 0,
     "is_free": false,
     "short_description": "A single-player auto battler career. Draft heroes, chase trait bonuses and climb a season of 8-player tournaments against about 300 simulated rivals, where every event brings its own rules and balance patch. Play offline, at your own pace, with no queue to wait in.",
-    "supported_languages": "English",
+    "supported_languages": "English, French, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Russian, Simplified Chinese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/ba0154ccdc06fb0792faf8812bca3e72cac04ae2/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/2a4a5a81fd0ea19a0e9fc4e30e4b877c4c0bbeaf/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/2a4a5a81fd0ea19a0e9fc4e30e4b877c4c0bbeaf/capsule_184x69.jpg",
@@ -8809,6 +8824,175 @@
     "content_descriptors": {
       "ids": [],
       "notes": null
+    }
+  },
+  "5643860": {
+    "type": "game",
+    "name": "Hush Hunt",
+    "steam_appid": 5643860,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "The Hunter is blindfolded. You see everything. But every step, every knocked-over can and every noise into your mic can give you away. Hush Hunt is online hide-and-seek for 2 to 8 players where the only hiding place is silence. Slip right past them... without a sound.",
+    "supported_languages": "English, French, Simplified Chinese, Spanish - Latin America, Portuguese - Brazil, Russian",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643860/3f6b4e7912be3ed0d64029a8b442b769c168941e/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643860/24dda7b5bda546299faded3b4628e2af8b2f3663/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643860/24dda7b5bda546299faded3b4628e2af8b2f3663/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "Skorm"
+    ],
+    "publishers": [
+      "Skorm"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      23,
+      28,
+      36,
+      49,
+      62,
+      67,
+      68,
+      69,
+      70,
+      74
+    ],
+    "genres": [
+      1,
+      4,
+      23
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "26 Jan, 2027"
+    },
+    "support_info": {
+      "url": "",
+      "email": "skormsupport@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5643860",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5643860",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5644380": {
+    "type": "game",
+    "name": "Dyago",
+    "steam_appid": 5644380,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Build and run an island resort where one guest\u2019s best night out can wake another. Design your first lodge, hire a team and book a DJ. Follow guests from the ferry to checkout, then read their reviews before you build another bungalow.",
+    "supported_languages": "English",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644380/dd040f0187ad879edd7bbabd09b564d1fe5a69fe/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644380/06593c8c09da4a12d896167a4a597ab93fc04dc2/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644380/06593c8c09da4a12d896167a4a597ab93fc04dc2/capsule_184x69.jpg",
+    "website": "https://dyagoisland.com/",
+    "developers": [
+      "Robolobo OU"
+    ],
+    "publishers": [
+      "Robolobo OU"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    },
+    "categories": [
+      2,
+      62
+    ],
+    "genres": [
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "",
+      "email": "dyago@robolobo.xyz"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5644380",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644380/accbf9390befdc79010ace3f7be58bef9710db52/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5645320": {
+    "type": "game",
+    "name": "Darts Sim Arcade",
+    "steam_appid": 5645320,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "short_description": "Darts Sim Arcade is a darts simulator for PC. Both Career Mode and Arcade Tournament Mode feature various venues. In Career Mode, matches between CPU players affect the rankings and make the headlines. Customise your darts, play in 2 Player Mode or win prizes on the game show, Darts of Fortune.",
+    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645320/342c32efa54df0a484cae46277c7a2cbf40f026b/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645320/411b3be42df8868939236755141f4213e9e7f376/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645320/411b3be42df8868939236755141f4213e9e7f376/capsule_184x69.jpg",
+    "website": null,
+    "developers": [
+      "BT_Sculpts_3D"
+    ],
+    "publishers": [
+      "BT_Sculpts_3D"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      24,
+      28,
+      37,
+      49,
+      55,
+      56,
+      57,
+      58,
+      62,
+      67,
+      68,
+      74,
+      76,
+      78,
+      80
+    ],
+    "genres": [
+      18,
+      28
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "http://instagram.com/bt.sculpts.3d",
+      "email": ""
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5645320",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645320/b12b18ec58c8855267a61c9dbef165769238338c/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [
+        5
+      ],
+      "notes": "Some pub venues include bottles, beer glasses and other alcohol-related scenery. Darts of Fortune lets players spend credits earned through gameplay to enter challenges, win random virtual prizes and risk their winnings for additional rewards. Credits cannot be purchased with real money or exchanged for cash. The game contains no nudity, sexual content, graphic violence or gore."
     }
   }
 }
