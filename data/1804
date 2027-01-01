@@ -6518,10 +6518,11 @@
     "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413840/cb5167258573c9875e3f504a1adb5d05662cf20e/page_bg_raw.jpg",
     "content_descriptors": {
       "ids": [
+        1,
         2,
         5
       ],
-      "notes": "MONOMANIA is a collection of games. Some of them contain violence, blood, severed limbs, zombies, corpses, frightening scenes and school bullying. You cannot always tell which ones from the title or the screenshots."
+      "notes": "MONOMANIA is a collection of games. Some of them contain violence, blood, severed limbs, zombies, corpses, frightening scenes, school bullying, stalking, crime, illegal drug use, drinking and smoking, and scenes that imply sexual content. You cannot always tell which ones from the title or the screenshots."
     }
   },
   "5412080": {
@@ -7002,7 +7003,19 @@
     "publishers": [
       "Fernando Raggetti"
     ],
-    "package_groups": [],
+    "packages": [
+      1868559
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Los Fantasmas del Parque",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -7019,8 +7032,8 @@
       70
     ],
     "release_date": {
-      "coming_soon": true,
-      "date": "Coming soon"
+      "coming_soon": false,
+      "date": "31 Dec, 2026"
     },
     "support_info": {
       "url": "",

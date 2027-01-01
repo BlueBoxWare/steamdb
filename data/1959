@@ -63,6 +63,7 @@
     "steam_appid": 5877630,
     "required_age": 0,
     "is_free": false,
+    "controller_support": "full",
     "short_description": "Sweep one side of a glass aisle and a koi cleans the other. Restore a forgotten library in this first-person cleaning game. Upgrade your brush, conjure a whirlwind of pages and step through a picture book to wash the gardens beyond.",
     "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877630/303ca16d4c40040be83e8dae54263396290d7b96/header.jpg",
@@ -75,7 +76,19 @@
     "publishers": [
       "CassidyDev"
     ],
-    "package_groups": [],
+    "packages": [
+      2019708
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Sunwash",
+        "description": "",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false"
+      }
+    ],
     "platforms": {
       "windows": true,
       "mac": false,
@@ -85,6 +98,11 @@
       2,
       22,
       23,
+      28,
+      55,
+      56,
+      57,
+      58,
       62,
       69,
       74,
@@ -96,8 +114,11 @@
       23,
       28
     ],
+    "achievements": {
+      "total": 44
+    },
     "release_date": {
-      "coming_soon": true,
+      "coming_soon": false,
       "date": "1 Jan, 2027"
     },
     "support_info": {
@@ -874,8 +895,9 @@
     "steam_appid": 5877610,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Every can on Earth. One very small press. Flatten a mountain of 100 billion cans in this first-person incremental game. Climb the pile, spend scrap on bigger machines and save the very last crunch for yourself.",
-    "supported_languages": "English",
+    "controller_support": "full",
+    "short_description": "Every can on Earth. One very small press. Crush 100 billion cans to get your sea view back. Pull the lever, automate the pier and drive a nine-ton steamroller over a barge piled high with cans in this first-person incremental game.",
+    "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Bulgarian, Czech, Danish, Dutch, Finnish, Greek, Hungarian, Indonesian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese - Brazil, Portuguese - Portugal, Romanian, Russian, Simplified Chinese, Spanish - Latin America, Swedish, Thai, Traditional Chinese, Turkish, Ukrainian, Vietnamese",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877610/940d566c71135701f19eef1a13b12e2e3564bd2e/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877610/df2e18fda5e85cf262eb679ccecfda65c66250c1/capsule_231x87.jpg",
     "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877610/df2e18fda5e85cf262eb679ccecfda65c66250c1/capsule_184x69.jpg",
@@ -894,7 +916,16 @@
     },
     "categories": [
       2,
-      62
+      22,
+      23,
+      28,
+      55,
+      56,
+      57,
+      58,
+      62,
+      69,
+      79
     ],
     "genres": [
       4,
@@ -1855,7 +1886,7 @@
     ],
     "release_date": {
       "coming_soon": true,
-      "date": "March 2027"
+      "date": "June 2027"
     },
     "support_info": {
       "url": "",
@@ -2434,7 +2465,7 @@
     "steam_appid": 5879570,
     "required_age": 0,
     "is_free": false,
-    "short_description": "Weave through traffic on Georgia's real roads, from the Rikoti tunnels to the Black Sea coast. Drive a Rustavi-Tbilisi minibus, beat the clock solo or race friends online, with Georgian folk metal on the radio.",
+    "short_description": "Chouare Qorivit means &quot;pass it like a hawk&quot;. Overtake everyone on real Caucasian highways and claim territories while listening to our unhinged radio. Or other players will claim territories of the map.",
     "supported_languages": "English, Georgian, Ukrainian",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879570/9cc08b848b167a3686c5cf9c3b32a336ae14b80b/header.jpg",
     "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879570/6813c6357fbe6ad9e4386ed97a54bac9f795d9eb/capsule_231x87.jpg",
@@ -2453,8 +2484,11 @@
       "linux": false
     },
     "categories": [
+      1,
       2,
       18,
+      36,
+      49,
       62
     ],
     "genres": [
@@ -2637,8 +2671,13 @@
     },
     "categories": [
       2,
+      22,
       23,
-      62
+      62,
+      68,
+      78,
+      79,
+      80
     ],
     "genres": [
       2,
@@ -4068,6 +4107,643 @@
     },
     "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879670",
     "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879670",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879280": {
+    "type": "game",
+    "name": "Whisperdeep",
+    "steam_appid": 5879280,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "See with sound in a first-person dark fantasy roguelike. Each echo draws the dungeon in points of light and gives its hunters a way to find you. Lure them with bells, slip past in silence, and leave a message for the next mage who finds your bones.",
+    "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879280/a66b97475044b415dc9fece49277df6d1aecb9aa/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879280/3d1d9cd6fc16a2e0fa7628a4de27be2935833d30/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879280/3d1d9cd6fc16a2e0fa7628a4de27be2935833d30/capsule_184x69.jpg",
+    "website": "https://whisperdeep.com/",
+    "developers": [
+      "PortosLabs"
+    ],
+    "publishers": [
+      "PortosLabs"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      2,
+      18,
+      62,
+      64,
+      66,
+      67,
+      68,
+      69,
+      74
+    ],
+    "genres": [
+      1,
+      23,
+      25
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://portoslabs.com/support/",
+      "email": "game@whisperdeep.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879280",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879280/b2f01776bb41c6eb338e9fc52edce383faede80d/page_bg_raw.jpg",
+    "content_descriptors": {
+      "ids": [
+        5
+      ],
+      "notes": "Whisperdeep features dark spaces, sudden sounds and creatures that hunt by ear. You can fight and kill them with spells and a staff. Combat is shown in flashes of coloured points, without graphic injury or gore. The narrator sometimes jokes about your deaths. You can find the skeletons and last messages of your previous characters."
+    }
+  },
+  "5879700": {
+    "type": "dlc",
+    "name": "Board Tales: Chess - Forest Set",
+    "steam_appid": 5879700,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for Chess. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879700/4c4cdeea1447e39fbbc26b2d6da385b68c96a82d/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879700/0a8e434aa21289311fe08d79bb5775172dce7569/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879700/0a8e434aa21289311fe08d79bb5775172dce7569/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879700",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879700",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879710": {
+    "type": "dlc",
+    "name": "Board Tales: Chess - Sunstone Set",
+    "steam_appid": 5879710,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for Chess. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879710/44cb2e5eb25b992e1adbc195625411a7628aa465/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879710/766f4a04ac0aca58409de0445fb31e394b03ef2e/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879710/766f4a04ac0aca58409de0445fb31e394b03ef2e/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879710",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879710",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879720": {
+    "type": "dlc",
+    "name": "Board Tales: Chess - Druid Set",
+    "steam_appid": 5879720,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for Chess. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879720/e88660b94e57cd3eaeca0d42a8da5f19fcf4beaa/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879720/6ed77d6791681efa26678dfbb8f05dab3dcf44b7/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879720/6ed77d6791681efa26678dfbb8f05dab3dcf44b7/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879720",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879720",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879730": {
+    "type": "dlc",
+    "name": "Board Tales: Chess - Sakura Dynasty Set",
+    "steam_appid": 5879730,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for Chess. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879730/a111991e4fdd45d0653e3bc87022fe90a4b917f9/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879730/380ac4e4c50516dc646fc6117e03aacd87e3876b/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879730/380ac4e4c50516dc646fc6117e03aacd87e3876b/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879730",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879730",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879740": {
+    "type": "dlc",
+    "name": "Board Tales: RPS - Tanuki Set",
+    "steam_appid": 5879740,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for RPS. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879740/9e8ff26657fee3b44978e63e55fe12df6d158521/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879740/b1c4fb1b7d058e1f90063ba79bc2dd1292c1c171/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879740/b1c4fb1b7d058e1f90063ba79bc2dd1292c1c171/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879740",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879740",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879750": {
+    "type": "dlc",
+    "name": "Board Tales: RPS - Inugami Set",
+    "steam_appid": 5879750,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for RPS. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879750/b7c2f8bc13a1247a724744768906ed1ab79fc0cc/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879750/d35125631acacdac78be71884dd58e930f26f586/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879750/d35125631acacdac78be71884dd58e930f26f586/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879750",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879750",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879760": {
+    "type": "dlc",
+    "name": "Board Tales: RPS - Kappa Set",
+    "steam_appid": 5879760,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for RPS. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879760/b23979048db3604a19f80c205eec60f0aa4bf2fd/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879760/3b860573ad27ac442a9ab89cf963dabdffcbef09/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879760/3b860573ad27ac442a9ab89cf963dabdffcbef09/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879760",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879760",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879770": {
+    "type": "dlc",
+    "name": "Board Tales: RPS - Kitsune Set",
+    "steam_appid": 5879770,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom piece set for RPS. Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879770/1e8aad32de3a7e9f6e044f9aaca65264d753545e/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879770/492a1de0ab511bd2394341c2f49b103b9080464f/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879770/492a1de0ab511bd2394341c2f49b103b9080464f/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879770",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879770",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879780": {
+    "type": "dlc",
+    "name": "Board Tales: Tokens - Biscuit Set",
+    "steam_appid": 5879780,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom token set for all token-based games (such as Checkers and Nine Men's Morris). Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879780/25faf93b614ee0b29c24431987c4399715e2e438/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879780/774627bc46b3026cd5a560aa7184ee83172fd948/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879780/774627bc46b3026cd5a560aa7184ee83172fd948/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879780",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879780",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    }
+  },
+  "5879790": {
+    "type": "dlc",
+    "name": "Board Tales: Tokens - Raccoon and Tiger Set",
+    "steam_appid": 5879790,
+    "required_age": 0,
+    "is_free": false,
+    "short_description": "Unlocks this custom token set for all token-based games (such as Checkers and Nine Men's Morris). Usable in both single-player and online multiplayer matches.",
+    "fullgame": {
+      "appid": "5673870",
+      "name": "Board Tales"
+    },
+    "supported_languages": "English<strong>*</strong>, Hungarian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879790/dce653011035f53fa1cb8b27da95d0eb75836afa/header.jpg",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879790/30f52d46b85443fc1b07034b908adcb1ab95f28e/capsule_231x87.jpg",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5879790/30f52d46b85443fc1b07034b908adcb1ab95f28e/capsule_184x69.jpg",
+    "website": "https://glitchyframestudio.eu",
+    "developers": [
+      "Glitchy Frame Studio"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      1,
+      2,
+      21,
+      22,
+      23,
+      24,
+      36,
+      37,
+      44,
+      49
+    ],
+    "genres": [
+      2,
+      4,
+      23,
+      37
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://glitchyframestudio.eu",
+      "email": "glitchyframestudio@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879790",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5879790",
     "content_descriptors": {
       "ids": [],
       "notes": null
